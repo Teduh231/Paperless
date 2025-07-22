@@ -19,7 +19,7 @@ export function ClientsSection() {
             <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105">
               <div className="flex justify-center mb-4">
                 <Image
-                  src="https://placehold.co/100x100.png"
+                  src="https://placehold.co/80x80.png"
                   alt="Hospital Building"
                   width={80}
                   height={80}
