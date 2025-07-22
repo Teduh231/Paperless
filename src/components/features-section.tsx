@@ -1,5 +1,6 @@
 import { GlassCard } from "@/components/ui/glass-card";
 import Image from 'next/image';
+import { Button } from "@/components/ui/button";
 
 export function FeaturesSection() {
   return (
@@ -12,7 +13,7 @@ export function FeaturesSection() {
               Save valuable time for clinicians and reduce administrative workloads with PaperlessHospital, designed for both hospitals and clinics. PaperlessHospital integrates AI Scribe technology to seamlessly capture and summarize patient visits, alongside Medical Dictation for precise voice-to-text documentation, and Medical Search for quick, efficient data retrieval. With easy installation and full compatibility across all EHR systems, PaperlessHospital enhances the efficiency of your medical practice. Start optimizing clinical documentation in your hospital or clinic with PaperlessHospital today.
             </p>
             <div className="mt-8">
-                <button className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold">Schedule a Meeting</button>
+                <Button>Schedule a Meeting</Button>
             </div>
           </div>
           <GlassCard className="p-4">

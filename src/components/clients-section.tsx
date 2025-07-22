@@ -9,7 +9,7 @@ const clients = [
 
 export function ClientsSection() {
   return (
-    <section id="klien" className="w-full py-16 bg-muted">
+    <section id="klien" className="w-full py-16 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Clients</h2>
@@ -18,7 +18,7 @@ export function ClientsSection() {
           {clients.map((client, index) => (
             <GlassCard key={index} className="p-8">
               <div className="flex justify-center mb-4">
-                <Hospital className="w-12 h-12 text-blue-600" />
+                <Hospital className="w-12 h-12 text-primary" />
               </div>
               <p className="text-4xl font-bold text-foreground">{client.count}</p>
               <p className="text-lg text-muted-foreground">{client.type}</p>

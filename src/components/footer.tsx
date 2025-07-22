@@ -9,7 +9,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="space-y-4 md:col-span-2">
               <Link href="/" className="flex items-center gap-2" prefetch={false}>
-                <Hospital className="h-7 w-7 text-blue-600" />
+                <Hospital className="h-7 w-7 text-primary" />
                 <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
               </Link>
               <p className="text-muted-foreground text-sm">
@@ -32,9 +32,9 @@ export function Footer() {
             <div>
               <h3 className="font-semibold text-foreground mb-4">Ikuti Kami</h3>
               <div className="flex space-x-4">
-                <Link href="#" className="text-muted-foreground transition hover:text-blue-600"><Youtube size={20} /></Link>
-                <Link href="#" className="text-muted-foreground transition hover:text-blue-600"><Instagram size={20} /></Link>
-                <Link href="#" className="text-muted-foreground transition hover:text-blue-600"><Linkedin size={20} /></Link>
+                <Link href="#" className="text-muted-foreground transition hover:text-primary"><Youtube size={20} /></Link>
+                <Link href="#" className="text-muted-foreground transition hover:text-primary"><Instagram size={20} /></Link>
+                <Link href="#" className="text-muted-foreground transition hover:text-primary"><Linkedin size={20} /></Link>
               </div>
             </div>
           </div>
