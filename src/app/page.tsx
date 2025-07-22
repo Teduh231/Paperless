@@ -5,7 +5,6 @@ import { ClientsSection } from '@/components/clients-section';
 import { CtaSection } from '@/components/cta-section';
 import { BenefitsSection } from '@/components/benefits-section';
 import { YoutubeSection } from '@/components/youtube-section';
-import { PortfolioSection } from '@/components/portfolio-section';
 
 export default function Home() {
   return (
@@ -15,7 +14,6 @@ export default function Home() {
       <FeaturesSection />
       <SolutionsSection />
       <YoutubeSection />
-      <PortfolioSection />
       <BenefitsSection />
       <CtaSection />
     </div>

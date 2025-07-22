@@ -34,11 +34,16 @@ export function PortfolioSection() {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Portfolio</h2>
         </div>
-        <Carousel className="w-full max-w-4xl mx-auto">
+        <Carousel
+          opts={{
+            align: "start",
+          }}
+          className="w-full max-w-sm sm:max-w-xl md:max-w-2xl lg:max-w-4xl mx-auto"
+        >
           <CarouselContent>
             {portfolioItems.map((item, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                <div className="p-1">
+                <div className="p-1 h-full">
                     <GlassCard className="p-6 flex flex-col items-center justify-center h-full text-center">
                         <Image
                             src={item.image}
