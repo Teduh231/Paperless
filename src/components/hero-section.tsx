@@ -5,8 +5,11 @@ import { Card } from '@/components/ui/card';
 
 export function HeroSection() {
   return (
-    <section className="w-full pt-32 pb-16">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section className="relative w-full pt-32 pb-16 overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <div className="jumbo absolute -inset-[10px] opacity-50"></div>
+      </div>
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <Badge variant="secondary" className="mb-4 bg-primary/20 text-primary border-primary/30">
           Solusi Manajemen Rumah Sakit #1
         </Badge>
@@ -24,7 +27,7 @@ export function HeroSection() {
           </Button>
         </div>
       </div>
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 mt-16">
          <Card className="p-4 bg-card/10 border-border/10 backdrop-blur-lg">
            <Image
             src="https://placehold.co/1200x600.png"
