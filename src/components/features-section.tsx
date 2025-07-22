@@ -3,7 +3,7 @@ import Image from 'next/image';
 
 export function FeaturesSection() {
   return (
-    <section id="fitur" className="w-full py-16">
+    <section id="fitur" className="w-full py-16 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div>

@@ -5,7 +5,7 @@ import { GlassCard } from '@/components/ui/glass-card';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full pt-48 pb-32 overflow-hidden">
+    <section className="relative w-full pt-48 pb-32 overflow-hidden bg-background">
       <div className="wave-bg">
         <div className="wave"></div>
         <div className="wave"></div>
