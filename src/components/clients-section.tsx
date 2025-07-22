@@ -27,10 +27,10 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-background/20 backdrop-blur-sm border border-white/30">
+            <div key={index} className="p-8 transition-transform duration-300 hover:scale-105">
               <p className="text-4xl font-bold text-white">{client.count}</p>
               <p className="text-lg text-gray-200">{client.type}</p>
-            </GlassCard>
+            </div>
           ))}
         </div>
       </div>
