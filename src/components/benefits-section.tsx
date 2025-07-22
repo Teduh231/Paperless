@@ -34,7 +34,7 @@ export function BenefitsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {benefits.map((benefit, index) => (
-            <GlassCard key={index} className="text-left p-6 transition-all duration-300 hover:-translate-y-2 overflow-hidden">
+            <GlassCard key={index} className="text-left p-6 transition-all duration-300 hover:-translate-y-2 hover:scale-105 overflow-hidden">
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-primary/10 rounded-full">
                   {benefit.icon}

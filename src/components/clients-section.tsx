@@ -16,7 +16,7 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <GlassCard key={index} className="p-8">
+            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105">
               <div className="flex justify-center mb-4">
                 <Hospital className="w-12 h-12 text-primary" />
               </div>
