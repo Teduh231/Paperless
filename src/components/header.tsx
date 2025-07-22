@@ -9,7 +9,7 @@ import { Menu, Hospital } from 'lucide-react';
 const navLinks = [
   { href: '/', label: 'Homepage' },
   { href: '/about', label: 'About Us' },
-  { href: '#services', label: 'Services' },
+  { href: '/services', label: 'Services' },
   { href: '#blog', label: 'Blog' },
   { href: '#contact', label: 'Contact' },
 ];
