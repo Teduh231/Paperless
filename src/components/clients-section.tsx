@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { GlassCard } from '@/components/ui/glass-card';
 
 const clients = [
   { count: 2, type: 'Type A Hospitals' },
@@ -12,7 +11,7 @@ export function ClientsSection() {
     <section id="klien" className="relative w-full py-16 text-white">
         <div className="absolute inset-0">
             <Image
-            src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3NwaXRhbHxlbnwwfHx8fDE3NTMwNTM1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080"
+            src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc1MzA1MzkxOXww&ixlib=rb-4.1.0&q=80&w=1080"
             alt="Hospital building background"
             layout="fill"
             objectFit="cover"
@@ -27,10 +26,10 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105">
+            <div key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-black/20 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10">
               <p className="text-4xl font-bold text-white">{client.count}</p>
               <p className="text-lg text-gray-200">{client.type}</p>
-            </GlassCard>
+            </div>
           ))}
         </div>
       </div>
