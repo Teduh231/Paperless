@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet';
 import { Menu, Hospital } from 'lucide-react';
 
 const navLinks = [
@@ -48,11 +48,16 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="bg-background/80 backdrop-blur-xl border-l-border/20">
+                <SheetHeader>
+                  <SheetTitle>
+                    <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false}>
+                      <Hospital className="h-7 w-7 text-primary" />
+                      <span className="text-xl font-bold text-white">Liquid Paperless</span>
+                    </Link>
+                  </SheetTitle>
+                  <SheetDescription className="sr-only">Main Menu</SheetDescription>
+                </SheetHeader>
                 <div className="flex flex-col gap-6 p-6">
-                  <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false}>
-                    <Hospital className="h-7 w-7 text-primary" />
-                    <span className="text-xl font-bold text-white">Liquid Paperless</span>
-                  </Link>
                   <nav className="flex flex-col gap-4">
                     {navLinks.map((link) => (
                       <Link
