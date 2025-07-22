@@ -19,7 +19,7 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mt-4 flex h-16 items-center justify-between rounded-2xl bg-background/50 border backdrop-blur-lg px-6 shadow-lg">
+        <div className="mt-4 flex h-16 items-center justify-between rounded-2xl bg-background/80 border backdrop-blur-lg px-6 shadow-lg">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
             <Hospital className="h-7 w-7 text-blue-600" />
             <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
@@ -55,7 +55,9 @@ export function Header() {
                       <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
                     </Link>
                   </SheetTitle>
-                  <SheetDescription className="sr-only">Main Menu</SheetDescription>
+                  <SheetDescription>
+                    Navigate through the features of Liquid Paperless.
+                  </SheetDescription>
                 </SheetHeader>
                 <div className="flex flex-col gap-6 p-6">
                   <nav className="flex flex-col gap-4">
