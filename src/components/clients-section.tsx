@@ -1,10 +1,10 @@
 import { GlassCard } from '@/components/ui/glass-card';
-import { Hospital } from 'lucide-react';
+import Image from 'next/image';
 
 const clients = [
   { count: 2, type: 'Type A Hospitals' },
   { count: 3, type: 'Type B Hospitals' },
-  { count: 9, type: 'Type C Hospitals' },
+  { count: 9, 'type': 'Type C Hospitals' },
 ]
 
 export function ClientsSection() {
@@ -18,7 +18,14 @@ export function ClientsSection() {
           {clients.map((client, index) => (
             <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105">
               <div className="flex justify-center mb-4">
-                <Hospital className="w-12 h-12 text-primary" />
+                <Image
+                  src="https://placehold.co/100x100.png"
+                  alt="Hospital Building"
+                  width={80}
+                  height={80}
+                  className="rounded-lg"
+                  data-ai-hint="hospital building"
+                />
               </div>
               <p className="text-4xl font-bold text-foreground">{client.count}</p>
               <p className="text-lg text-muted-foreground">{client.type}</p>
