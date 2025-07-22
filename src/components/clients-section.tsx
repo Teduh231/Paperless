@@ -12,12 +12,12 @@ export function ClientsSection() {
     <section id="klien" className="relative w-full py-16 text-white">
         <div className="absolute inset-0">
             <Image
-            src="https://placehold.co/1920x1080.png"
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxMYWJvcmF0b3J5fGVufDB8fHx8MTc1Mjg0MjE3OHww&ixlib=rb-4.1.0&q=80&w=1080"
             alt="Hospital building background"
             layout="fill"
             objectFit="cover"
             className="z-0"
-            data-ai-hint="hospital exterior"
+            data-ai-hint="hospital building"
             />
             <div className="absolute inset-0 bg-black/60 z-10"></div>
         </div>
