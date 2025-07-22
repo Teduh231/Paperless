@@ -1,5 +1,6 @@
 import { BenefitsSection } from '@/components/benefits-section';
 import { ChallengesSection } from '@/components/challenges-section';
+import { ContactFormSection } from '@/components/contact-form-section';
 import { PortfolioSection } from '@/components/portfolio-section';
 import { ServicesSection } from '@/components/services-section';
 
@@ -10,6 +11,7 @@ export default function ServicesPage() {
       <ChallengesSection />
       <BenefitsSection />
       <PortfolioSection />
+      <ContactFormSection />
     </div>
   );
 }
