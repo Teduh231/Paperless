@@ -3,7 +3,6 @@ import { FeaturesSection } from '@/components/features-section';
 import { SolutionsSection } from '@/components/solutions-section';
 import { ClientsSection } from '@/components/clients-section';
 import { CtaSection } from '@/components/cta-section';
-import { BenefitsSection } from '@/components/benefits-section';
 import { YoutubeSection } from '@/components/youtube-section';
 
 export default function Home() {
@@ -14,7 +13,6 @@ export default function Home() {
       <FeaturesSection />
       <SolutionsSection />
       <YoutubeSection />
-      <BenefitsSection />
       <CtaSection />
     </div>
   );
