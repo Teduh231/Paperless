@@ -7,7 +7,7 @@ import { YoutubeSection } from '@/components/youtube-section';
 
 export default function Home() {
   return (
-    <div className="flex flex-col items-center overflow-x-hidden space-y-32">
+    <div className="flex flex-col items-center overflow-x-hidden">
       <HeroSection />
       <ClientsSection />
       <FeaturesSection />
