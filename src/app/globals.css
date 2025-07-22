@@ -125,5 +125,5 @@
 }
 
 .glass-card {
-  @apply relative rounded-2xl border border-white/20 bg-white/10 p-4 shadow-xl backdrop-blur-lg;
+  @apply relative rounded-2xl border border-white/20 p-4 shadow-xl backdrop-blur-lg;
 }
