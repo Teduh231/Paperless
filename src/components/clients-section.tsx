@@ -27,17 +27,7 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-white/10 border-white/20">
-              <div className="flex justify-center mb-4">
-                <Image
-                  src="https://images.unsplash.com/photo-1586953208448-315b2394df79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc1MzA1MzYxNnww&ixlib=rb-4.1.0&q=80&w=1080"
-                  alt="Hospital Building"
-                  width={80}
-                  height={80}
-                  className="rounded-lg object-cover"
-                  data-ai-hint="hospital building"
-                />
-              </div>
+            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-background/20 backdrop-blur-sm border border-white/30">
               <p className="text-4xl font-bold text-white">{client.count}</p>
               <p className="text-lg text-gray-200">{client.type}</p>
             </GlassCard>
