@@ -11,22 +11,19 @@ import Image from "next/image"
 
 const portfolioItems = [
   {
-    image: "https://placehold.co/400x300.png",
+    image: "/slaunchpad.png",
     alt: "SLaunchpad AI",
-    "data-ai-hint": "logo SLaunchpad",
     title: "1st Winner"
   },
   {
-    image: "https://placehold.co/400x300.png",
-    alt: "AI Academy for Startups APAC",
-    "data-ai-hint": "logo google",
-    title: "One of the two Indonesian startups that are part of the Google AI Academy APAC"
+    image: "/healththon.png",
+    alt: "Healththon",
+    title: "Finalist"
   },
   {
-    image: "https://placehold.co/400x300.png",
-    alt: "Healththon",
-    "data-ai-hint": "logo health",
-    title: "Finalist"
+    image: "/google-for-startups.png",
+    alt: "AI Academy for Startups APAC",
+    title: "One of the two Indonesian startups that are part of the Google AI Academy APAC"
   }
 ]
 
@@ -48,8 +45,7 @@ export function PortfolioSection() {
                             alt={item.alt}
                             width={200}
                             height={150}
-                            className="mb-4 rounded-lg"
-                            data-ai-hint={item['data-ai-hint']}
+                            className="mb-4 rounded-lg object-contain h-24 w-auto"
                         />
                         <p className="text-lg text-muted-foreground font-semibold">{item.title}</p>
                     </GlassCard>
