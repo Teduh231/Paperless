@@ -1,27 +1,23 @@
-import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { FileText, Code, Clock, BarChart } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
+import Image from "next/image";
 
 const benefits = [
   {
-    icon: <FileText className="w-8 h-8 text-primary" />,
-    title: "Simplifies Patient Medical Documentation",
-    description: "The AI medical scribe streamlines the process of filling out patient medical records, ensuring accurate and efficient documentation."
+    title: "Advanced Technology",
+    description: "Kami menggunakan teknologi terbaru untuk memastikan sistem yang aman, efisien, dan ramah pengguna."
   },
   {
-    icon: <Code className="w-8 h-8 text-primary" />,
-    title: "Accelerates Automatic ICD-10 and ICD-9 Coding",
-    description: "It assists in speeding up the coding process by automatically generating accurate ICD-10 and ICD-9 codes based on patient data, reducing manual effort."
+    title: "Experienced Team",
+    description: "Tim ahli kami memiliki pengalaman luas dalam pengembangan dan implementasi sistem informasi rumah sakit."
   },
   {
-    icon: <Clock className="w-8 h-8 text-primary" />,
-    title: "Speeds Up the Claims Process",
-    description: "By automatically filling in the required data, the AI helps expedite the insurance claims process, reducing delays and errors."
+    title: "Customization",
+    description: "Layanan kami dapat disesuaikan dengan kebutuhan spesifik rumah sakit dan klinik Anda."
   },
   {
-    icon: <BarChart className="w-8 h-8 text-primary" />,
-    title: "Provides Real-Time Financial Dashboard Analysis",
-    description: "Offers a real-time financial analysis dashboard that allows healthcare providers to evaluate insurance revenue potential, enhancing decision-making for hospital operations."
+    title: "Support & Training",
+    description: "Kami menyediakan dukungan teknis dan pelatihan berkelanjutan untuk memastikan keberhasilan implementasi."
   },
 ]
 
@@ -32,22 +28,30 @@ export function BenefitsSection() {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Kenapa Harus PaperlessHospital.ID</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {benefits.map((benefit, index) => (
-            <GlassCard key={index} className="text-left p-6 transition-all duration-300 hover:-translate-y-2 hover:scale-105 overflow-hidden">
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-primary/10 rounded-full">
-                  {benefit.icon}
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">{benefit.title}</h3>
-                  <p className="text-muted-foreground">
-                    {benefit.description}
-                  </p>
-                </div>
-              </div>
-            </GlassCard>
-          ))}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+                <div className="absolute top-0 left-0 w-24 h-24 bg-primary/20 rounded-2xl -translate-x-4 -translate-y-4"></div>
+                <div className="absolute bottom-0 right-0 w-24 h-24 bg-secondary/20 rounded-2xl translate-x-4 translate-y-4"></div>
+                <Image
+                    src="https://placehold.co/600x400.png"
+                    alt="Team working"
+                    width={600}
+                    height={400}
+                    className="rounded-2xl relative z-10"
+                    data-ai-hint="team collaboration"
+                />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                {benefits.map((benefit, index) => (
+                    <div key={index}>
+                        <h3 className="text-xl font-bold text-foreground mb-2">{benefit.title}</h3>
+                        <p className="text-muted-foreground">{benefit.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+        <div className="text-center mt-12">
+            <Button size="lg">Jadwalkan Meeting</Button>
         </div>
       </div>
     </section>
