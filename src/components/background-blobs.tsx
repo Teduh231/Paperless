@@ -8,7 +8,7 @@ export function BackgroundBlobs() {
   if (!mounted) return null;
 
   return (
-    <div className="fixed top-0 left-0 w-full h-screen overflow-hidden -z-10">
+    <div className="fixed top-0 left-0 w-full h-screen overflow-hidden -z-50">
       <div className="absolute inset-0 overflow-hidden">
         <div className="jumbo absolute -inset-[10px] opacity-50"></div>
       </div>
