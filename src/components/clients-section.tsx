@@ -30,11 +30,11 @@ export function ClientsSection() {
             <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-transparent border-transparent">
               <div className="flex justify-center mb-4">
                 <Image
-                  src="https://placehold.co/80x80.png"
+                  src="https://images.unsplash.com/photo-1586953208448-315b2394df79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc1MzA1MzYxNnww&ixlib=rb-4.1.0&q=80&w=1080"
                   alt="Hospital Building"
                   width={80}
                   height={80}
-                  className="rounded-lg"
+                  className="rounded-lg object-cover"
                   data-ai-hint="hospital building"
                 />
               </div>
