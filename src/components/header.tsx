@@ -19,17 +19,17 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mt-4 flex h-16 items-center justify-between rounded-2xl bg-card/10 border border-border/10 px-6 backdrop-blur-lg shadow-lg">
+        <div className="mt-4 flex h-16 items-center justify-between rounded-2xl bg-background/50 border backdrop-blur-lg px-6 shadow-lg">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
-            <Hospital className="h-7 w-7 text-primary" />
-            <span className="text-xl font-bold text-white">Liquid Paperless</span>
+            <Hospital className="h-7 w-7 text-blue-600" />
+            <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-gray-300 hover:text-white transition-colors"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                 prefetch={false}
               >
                 {link.label}
@@ -43,16 +43,16 @@ export function Header() {
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-white" />
+                  <Menu className="h-6 w-6 text-foreground" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="bg-background/80 backdrop-blur-xl border-l-border/20">
+              <SheetContent side="right" className="bg-background/80 backdrop-blur-xl">
                 <SheetHeader>
                   <SheetTitle>
                     <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false}>
-                      <Hospital className="h-7 w-7 text-primary" />
-                      <span className="text-xl font-bold text-white">Liquid Paperless</span>
+                      <Hospital className="h-7 w-7 text-blue-600" />
+                      <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
                     </Link>
                   </SheetTitle>
                   <SheetDescription className="sr-only">Main Menu</SheetDescription>
@@ -63,7 +63,7 @@ export function Header() {
                       <Link
                         key={link.href}
                         href={link.href}
-                        className="text-lg font-medium text-gray-300 hover:text-white transition-colors"
+                        className="text-lg font-medium text-muted-foreground hover:text-foreground transition-colors"
                         onClick={() => setIsMenuOpen(false)}
                         prefetch={false}
                       >
