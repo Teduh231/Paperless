@@ -27,7 +27,7 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-white/20 border-white/30">
+            <GlassCard key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-transparent border-transparent">
               <div className="flex justify-center mb-4">
                 <Image
                   src="https://placehold.co/80x80.png"
