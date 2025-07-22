@@ -28,7 +28,7 @@ export function HeroSection() {
         </div>
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 mt-16">
-         <Card className="p-4 bg-background/50 backdrop-blur-lg">
+         <Card className="glass-card p-4">
            <Image
             src="https://placehold.co/1200x600.png"
             alt="Dashboard mockup"

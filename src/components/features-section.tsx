@@ -44,10 +44,7 @@ export function FeaturesSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, index) => (
-            <Card key={index} className="relative bg-card text-center p-6 transition-all duration-300 hover:bg-card/90 hover:-translate-y-2 shadow-md overflow-hidden">
-              <div className="absolute inset-0 z-0">
-                <div className="jumbo absolute -inset-[10px]"></div>
-              </div>
+            <Card key={index} className="glass-card text-center p-6 transition-all duration-300 hover:-translate-y-2 shadow-md overflow-hidden">
               <div className="relative z-10">
                 <CardHeader className="items-center">
                   <div className="p-4 bg-blue-600/10 rounded-full mb-4">

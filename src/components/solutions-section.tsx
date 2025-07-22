@@ -34,7 +34,7 @@ export function SolutionsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {solutions.map((solution, index) => (
-             <Card key={index} className="bg-card p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-secondary/50 shadow-md">
+             <Card key={index} className="glass-card p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-secondary/50 shadow-md">
                 <div className="p-5 bg-blue-600/10 rounded-full mb-5">
                    {solution.icon}
                 </div>

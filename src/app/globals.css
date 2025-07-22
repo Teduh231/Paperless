@@ -107,3 +107,19 @@
   opacity: 0.5;
   animation: jumbo 80s linear infinite;
 }
+
+.glass-card {
+  @apply relative bg-card/50;
+}
+
+.glass-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--radius); /* Uses the radius from your theme */
+  backdrop-filter: blur(8px);
+  filter: url(#glass-distortion);
+  isolation: isolate;
+  background-color: hsla(var(--card), 0.5);
+}

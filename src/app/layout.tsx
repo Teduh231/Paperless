@@ -23,6 +23,12 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></link>
       </head>
       <body className="font-body antialiased relative">
+        <svg style={{ display: 'none' }}>
+            <filter id="glass-distortion">
+                <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" result="noise" />
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </svg>
         <BackgroundGlass />
         <Header />
         <main className="relative z-10">
