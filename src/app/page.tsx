@@ -1,3 +1,17 @@
+import { HeroSection } from '@/components/hero-section';
+import { FeaturesSection } from '@/components/features-section';
+import { SolutionsSection } from '@/components/solutions-section';
+import { ClientsSection } from '@/components/clients-section';
+import { CtaSection } from '@/components/cta-section';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col items-center overflow-x-hidden space-y-32">
+      <HeroSection />
+      <FeaturesSection />
+      <SolutionsSection />
+      <ClientsSection />
+      <CtaSection />
+    </div>
+  );
 }
