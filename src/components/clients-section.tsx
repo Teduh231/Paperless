@@ -1,34 +1,27 @@
-import Image from 'next/image';
 import { GlassCard } from '@/components/ui/glass-card';
+import { Hospital } from 'lucide-react';
 
-const clientLogos = [
-  { src: "https://placehold.co/150x60.png", alt: "Client 1", hint: "health logo" },
-  { src: "https://placehold.co/150x60.png", alt: "Client 2", hint: "tech logo" },
-  { src: "https://placehold.co/150x60.png", alt: "Client 3", hint: "hospital logo" },
-  { src: "https://placehold.co/150x60.png", alt: "Client 4", hint: "clinic logo" },
-  { src: "https://placehold.co/150x60.png", alt: "Client 5", hint: "medical logo" },
-  { src: "https://placehold.co/150x60.png", alt: "Client 6", hint: "pharma logo" },
-];
+const clients = [
+  { count: 2, type: 'Type A Hospitals' },
+  { count: 3, type: 'Type B Hospitals' },
+  { count: 9, type: 'Type C Hospitals' },
+]
 
 export function ClientsSection() {
   return (
     <section id="klien" className="w-full py-16">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Dipercaya oleh Puluhan Instansi Kesehatan</h2>
-          <p className="mt-4 text-lg text-muted-foreground">Kami bangga dapat bekerja sama dengan para pemimpin di industri kesehatan.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Clients</h2>
         </div>
-        <div className="flex flex-wrap justify-center items-center gap-8">
-          {clientLogos.map((logo, index) => (
-            <GlassCard key={index} className="p-6 flex justify-center items-center h-28 w-48 transition-all duration-300 hover:bg-white/10">
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={150}
-                height={60}
-                className="opacity-70"
-                data-ai-hint={logo.hint}
-              />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          {clients.map((client, index) => (
+            <GlassCard key={index} className="p-8">
+              <div className="flex justify-center mb-4">
+                <Hospital className="w-12 h-12 text-blue-600" />
+              </div>
+              <p className="text-4xl font-bold text-foreground">{client.count}</p>
+              <p className="text-lg text-muted-foreground">{client.type}</p>
             </GlassCard>
           ))}
         </div>
