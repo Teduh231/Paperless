@@ -4,6 +4,8 @@ import { SolutionsSection } from '@/components/solutions-section';
 import { ClientsSection } from '@/components/clients-section';
 import { CtaSection } from '@/components/cta-section';
 import { BenefitsSection } from '@/components/benefits-section';
+import { YoutubeSection } from '@/components/youtube-section';
+import { PortfolioSection } from '@/components/portfolio-section';
 
 export default function Home() {
   return (
@@ -13,6 +15,8 @@ export default function Home() {
       <FeaturesSection />
       <BenefitsSection />
       <SolutionsSection />
+      <YoutubeSection />
+      <PortfolioSection />
       <CtaSection />
     </div>
   );

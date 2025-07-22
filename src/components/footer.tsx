@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Hospital, Youtube, Instagram, Linkedin } from "lucide-react";
+import { Youtube, Instagram, Linkedin } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -9,8 +10,14 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="space-y-4 md:col-span-2">
               <Link href="/" className="flex items-center gap-2" prefetch={false}>
-                <Hospital className="h-7 w-7 text-primary" />
-                <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
+                <Image 
+                  src="https://placehold.co/50x50.png"
+                  alt="Paperless Hospital Logo"
+                  width={40}
+                  height={40}
+                  data-ai-hint="logo hospital"
+                />
+                <span className="text-xl font-bold text-foreground">PaperlessHospital</span>
               </Link>
               <p className="text-muted-foreground text-sm">
                 Artificial Intelligence Implementer in Hospitals
