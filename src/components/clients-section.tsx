@@ -12,7 +12,7 @@ export function ClientsSection() {
     <section id="klien" className="relative w-full py-16 text-white">
         <div className="absolute inset-0">
             <Image
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxMYWJvcmF0b3J5fGVufDB8fHx8MTc1Mjg0MjE3OHww&ixlib=rb-4.1.0&q=80&w=1080"
+            src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3NwaXRhbHxlbnwwfHx8fDE3NTMwNTM1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080"
             alt="Hospital building background"
             layout="fill"
             objectFit="cover"
