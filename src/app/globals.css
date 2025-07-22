@@ -79,7 +79,7 @@
 }
 
 .wave {
-  background: hsla(160, 70%, 59%, 0.7); /* Jade Green */
+  background: hsla(185, 100%, 75%, 0.7); /* Light Blue */
   border-radius: 1000% 1000% 0 0;
   position: absolute;
   width: 200%;
@@ -96,14 +96,14 @@
   bottom: -1.25em;
   animation: wave 18s linear reverse infinite;
   opacity: 0.8;
-  background: hsla(160, 68%, 70%, 0.7); /* Aquamarine */
+  background: hsla(168, 86%, 76%, 0.7); /* Seafoam Green */
 }
 
 .wave:nth-of-type(3) {
   bottom: -2.5em;
   animation: wave 20s -1s reverse infinite;
   opacity: 0.9;
-  background: hsla(160, 60%, 88%, 0.7); /* Light Mint */
+  background: hsla(145, 87%, 62%, 0.7); /* Bright Green */
 }
 
 @keyframes wave {
