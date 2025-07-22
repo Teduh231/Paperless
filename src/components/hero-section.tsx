@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Card } from '@/components/ui/card';
+import { GlassCard } from '@/components/ui/glass-card';
 
 export function HeroSection() {
   return (
@@ -28,7 +28,7 @@ export function HeroSection() {
         </div>
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 mt-16">
-         <Card className="glass-card p-4">
+         <GlassCard>
            <Image
             src="https://placehold.co/1200x600.png"
             alt="Dashboard mockup"
@@ -37,7 +37,7 @@ export function HeroSection() {
             className="rounded-lg shadow-2xl"
             data-ai-hint="dashboard screen"
           />
-        </Card>
+        </GlassCard>
       </div>
     </section>
   );

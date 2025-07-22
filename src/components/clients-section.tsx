@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Card } from '@/components/ui/card';
+import { GlassCard } from '@/components/ui/glass-card';
 
 const clientLogos = [
   { src: "https://placehold.co/150x60.png", alt: "Client 1", hint: "health logo" },
@@ -20,7 +20,7 @@ export function ClientsSection() {
         </div>
         <div className="flex flex-wrap justify-center items-center gap-8">
           {clientLogos.map((logo, index) => (
-            <Card key={index} className="p-6 bg-card flex justify-center items-center h-28 w-48 transition-all duration-300 hover:bg-card/90 shadow-md">
+            <GlassCard key={index} className="p-6 flex justify-center items-center h-28 w-48 transition-all duration-300 hover:bg-white/10">
               <Image
                 src={logo.src}
                 alt={logo.alt}
@@ -29,7 +29,7 @@ export function ClientsSection() {
                 className="opacity-70"
                 data-ai-hint={logo.hint}
               />
-            </Card>
+            </GlassCard>
           ))}
         </div>
       </div>

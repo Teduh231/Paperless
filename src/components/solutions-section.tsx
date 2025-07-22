@@ -1,5 +1,6 @@
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Hospital, Building2, Beaker, ClipboardCheck } from "lucide-react";
+import { GlassCard } from "@/components/ui/glass-card";
 
 const solutions = [
   {
@@ -34,13 +35,13 @@ export function SolutionsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {solutions.map((solution, index) => (
-             <Card key={index} className="glass-card p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-secondary/50 shadow-md">
+             <GlassCard key={index} className="p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-secondary/50">
                 <div className="p-5 bg-blue-600/10 rounded-full mb-5">
                    {solution.icon}
                 </div>
                 <h3 className="text-xl font-bold text-foreground mb-2">{solution.title}</h3>
                 <p className="text-muted-foreground text-sm">{solution.description}</p>
-             </Card>
+             </GlassCard>
           ))}
         </div>
       </div>
