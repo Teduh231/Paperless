@@ -75,10 +75,11 @@
   width: 100%;
   height: 100%;
   overflow: hidden;
+  z-index: 0;
 }
 
 .wave {
-  background: hsla(165, 77%, 53%, 0.5);
+  background: hsla(145, 63%, 49%, 0.7); /* Jade Green */
   border-radius: 1000% 1000% 0 0;
   position: absolute;
   width: 200%;
@@ -95,12 +96,14 @@
   bottom: -1.25em;
   animation: wave 18s linear reverse infinite;
   opacity: 0.8;
+  background: hsla(175, 79%, 63%, 0.7); /* Aquamarine */
 }
 
 .wave:nth-of-type(3) {
   bottom: -2.5em;
   animation: wave 20s -1s reverse infinite;
   opacity: 0.9;
+  background: hsla(120, 100%, 25%, 0.7); /* Green */
 }
 
 @keyframes wave {
