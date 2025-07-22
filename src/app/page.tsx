@@ -13,10 +13,10 @@ export default function Home() {
       <HeroSection />
       <ClientsSection />
       <FeaturesSection />
-      <BenefitsSection />
       <SolutionsSection />
       <YoutubeSection />
       <PortfolioSection />
+      <BenefitsSection />
       <CtaSection />
     </div>
   );

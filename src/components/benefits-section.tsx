@@ -30,7 +30,7 @@ export function BenefitsSection() {
     <section id="benefits" className="w-full py-16 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Benefits of the AI Medical Scribe</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Kenapa Harus PaperlessHospital.ID</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {benefits.map((benefit, index) => (
