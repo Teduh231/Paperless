@@ -6,7 +6,7 @@ const offices = [
     {
       title: 'Head Office',
       address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-      image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib2R5JTIwbGVhc2luZ3xlbnwwfHx8fDE3NTM0Mjg3MDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: '/Gits-main_offic.png',
       imageHint: 'office building'
     },
     {
@@ -41,29 +41,35 @@ export default function ContactPage() {
                         </h1>
                     </div>
                     <div className="space-y-4">
-                        {offices.map((office, index) => (
-                            <Card key={index} className="overflow-hidden">
-                                <CardContent className="p-6">
-                                    <div className="flex justify-between items-start">
-                                        <div>
+                        {offices.map((office, index) => {
+                            if (office.image) {
+                                return (
+                                    <Card key={index} className="overflow-hidden relative text-white">
+                                        <Image 
+                                            src={office.image}
+                                            alt={office.title}
+                                            layout="fill"
+                                            objectFit="cover"
+                                            className="z-0"
+                                            data-ai-hint={office.imageHint}
+                                        />
+                                        <div className="absolute inset-0 bg-black/50 z-10"></div>
+                                        <CardContent className="p-6 relative z-20">
                                             <CardTitle className="text-xl mb-2">{office.title}</CardTitle>
-                                            <p className="text-muted-foreground">{office.address}</p>
-                                        </div>
-                                        {office.image && (
-                                            <Image 
-                                                src={office.image}
-                                                alt={office.title}
-                                                width={150}
-                                                height={75}
-                                                className="rounded-md object-cover hidden sm:block"
-                                                data-ai-hint={office.imageHint}
-
-                                            />
-                                        )}
-                                    </div>
-                                </CardContent>
-                            </Card>
-                        ))}
+                                            <p className="text-white/90">{office.address}</p>
+                                        </CardContent>
+                                    </Card>
+                                )
+                            }
+                            return (
+                                <Card key={index} className="overflow-hidden">
+                                    <CardContent className="p-6">
+                                        <CardTitle className="text-xl mb-2">{office.title}</CardTitle>
+                                        <p className="text-muted-foreground">{office.address}</p>
+                                    </CardContent>
+                                </Card>
+                            )
+                        })}
                     </div>
                 </div>
             </div>
