@@ -7,7 +7,7 @@ const offices = [
     {
         title: 'Head Office',
         address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?q=80&w=1473&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         imageHint: 'modern office building'
     },
     {
@@ -56,7 +56,7 @@ export default function ContactPage() {
                                                 src={office.image}
                                                 alt={office.title}
                                                 fill
-                                                className={`object-cover z-0 ${index === 0 ? 'blur-sm' : ''}`}
+                                                className={`object-cover z-0 ${index < 2 ? 'blur-sm' : ''}`}
                                                 data-ai-hint={office.imageHint}
                                             />
                                             <div className="absolute inset-0 bg-black/50 z-10"></div>
