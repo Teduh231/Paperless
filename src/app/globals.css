@@ -87,20 +87,20 @@
   animation: wave 10s -3s linear infinite;
   transform: translate3d(0, 0, 0);
   opacity: 0.8;
-  bottom: 0;
+  bottom: 5em;
   left: 0;
   z-index: -1;
 }
 
 .wave:nth-of-type(2) {
-  bottom: -1.25em;
+  bottom: 3.75em;
   animation: wave 18s linear reverse infinite;
   opacity: 0.8;
   background: hsla(168, 86%, 76%, 0.7); /* Seafoam Green */
 }
 
 .wave:nth-of-type(3) {
-  bottom: -2.5em;
+  bottom: 2.5em;
   animation: wave 20s -1s reverse infinite;
   opacity: 0.9;
   background: hsla(145, 87%, 62%, 0.7); /* Bright Green */
