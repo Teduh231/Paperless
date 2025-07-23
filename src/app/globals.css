@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%; /* White */
-    --foreground: 222.2 47.4% 11.2%; /* Dark Blue */
+    --background: 0 0% 98%; /* #F9F9F9 */
+    --foreground: 224 28% 14%; /* #1A202C */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 47.4% 11.2%;
+    --card-foreground: 224 28% 14%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 47.4% 11.2%;
-    --primary: 195 85% 60%;
+    --popover-foreground: 224 28% 14%;
+    --primary: 217 84% 55%; /* #2F80ED */
     --primary-foreground: 210 40% 98%;
-    --secondary: 160 68% 90%;
-    --secondary-foreground: 160 70% 10%;
-    --muted: 160 60% 95%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 160 68% 80%;
-    --accent-foreground: 160 70% 10%;
+    --secondary: 172 56% 36%; /* #2D9C8D */
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 13% 91%;
+    --muted-foreground: 220 9% 45%;
+    --accent: 220 13% 91%;
+    --accent-foreground: 224 28% 14%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 195 85% 60%;
+    --border: 220 13% 89%;
+    --input: 220 13% 89%;
+    --ring: 217 84% 55%;
     --radius: 1rem;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
@@ -70,16 +70,16 @@
 
 .wave-bg {
   position: absolute;
-  top: 0;
+  margin-top: 250px;
   left: 0;
   width: 100%;
   height: 100%;
   overflow: hidden;
-  z-index: 0;
+  z-index: 100;
 }
 
 .wave {
-  background: hsla(185, 100%, 75%, 0.7); /* Light Blue */
+  background: hsla(196, 88%, 70%, 0.7); /* #56CCF2 with opacity */
   border-radius: 1000% 1000% 0 0;
   position: absolute;
   width: 200%;
@@ -87,23 +87,23 @@
   animation: wave 10s -3s linear infinite;
   transform: translate3d(0, 0, 0);
   opacity: 0.8;
-  bottom: 10em;
+  bottom: 12em;
   left: 0;
   z-index: -1;
 }
 
 .wave:nth-of-type(2) {
-  bottom: 8.75em;
+  bottom: 10.75em;
   animation: wave 18s linear reverse infinite;
   opacity: 0.8;
-  background: hsla(168, 86%, 76%, 0.7); /* Seafoam Green */
+  background: hsla(172, 56%, 45%, 0.7); /* #2D9C8D with opacity */
 }
 
 .wave:nth-of-type(3) {
-  bottom: 7.5em;
+  bottom: 9.5em;
   animation: wave 20s -1s reverse infinite;
   opacity: 0.9;
-  background: hsla(145, 87%, 62%, 0.7); /* Bright Green */
+  background: hsla(184, 76%, 60%, 0.7); /* Midpoint of gradient */
 }
 
 @keyframes wave {
