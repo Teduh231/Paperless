@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 
 export function CtaSection() {
   return (
-    <section id="kontak" className="w-full py-16 pb-32 relative overflow-hidden">
+    <section id="kontak" className="w-full py-16 pb-48 relative overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="jumbo absolute -inset-[10px]"></div>
         <div className="wave-bg">
