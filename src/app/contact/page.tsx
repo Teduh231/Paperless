@@ -1,5 +1,4 @@
 
-import { AnimateOnScroll } from '@/components/AnimateOnScroll';
 import { ContactFormSection } from '@/components/contact-form-section';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
@@ -8,7 +7,7 @@ const offices = [
     {
         title: 'Head Office',
         address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-        image: 'https://images.unsplash.com/photo-1554629947-334ff61d85dc?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://images.unsplash.com/photo-1517574439248-a0c86b203a31?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         imageHint: 'modern office building'
     },
     {
@@ -38,51 +37,47 @@ export default function ContactPage() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
 
                     {/* Left Column: Form */}
-                    <AnimateOnScroll>
-                        <ContactFormSection />
-                    </AnimateOnScroll>
+                    <ContactFormSection />
 
                     {/* Right Column: Address Info */}
-                    <AnimateOnScroll delay="delay-200">
-                        <div className="space-y-8">
-                            <div>
-                                <span className="text-sm font-bold text-primary tracking-widest">CONTACT US</span>
-                                <h1 className="text-4xl md:text-5xl font-bold text-foreground mt-2">
-                                    Have an Idea or a Project in Mind? <span className="text-primary">Let's Bring It to Life!</span>
-                                </h1>
-                            </div>
-                            <div className="space-y-4">
-                                {offices.map((office, index) => {
-                                    if (office.image) {
-                                        return (
-                                            <Card key={index} className="overflow-hidden relative text-white">
-                                                <Image
-                                                    src={office.image}
-                                                    alt={office.title}
-                                                    fill
-                                                    className={`object-cover z-0 blur-sm`}
-                                                    data-ai-hint={office.imageHint}
-                                                />
-                                                <div className="absolute inset-0 bg-black/50 z-10"></div>
-                                                <CardContent className="p-6 relative z-20">
-                                                    <CardTitle className="text-xl mb-2">{office.title}</CardTitle>
-                                                    <p className="text-white/90">{office.address}</p>
-                                                </CardContent>
-                                            </Card>
-                                        )
-                                    }
+                    <div className="space-y-8">
+                        <div>
+                            <span className="text-sm font-bold text-primary tracking-widest">CONTACT US</span>
+                            <h1 className="text-4xl md:text-5xl font-bold text-foreground mt-2">
+                                Have an Idea or a Project in Mind? <span className="text-primary">Let's Bring It to Life!</span>
+                            </h1>
+                        </div>
+                        <div className="space-y-4">
+                            {offices.map((office, index) => {
+                                if (office.image) {
                                     return (
-                                        <Card key={index} className="overflow-hidden">
-                                            <CardContent className="p-6">
+                                        <Card key={index} className="overflow-hidden relative text-white">
+                                            <Image
+                                                src={office.image}
+                                                alt={office.title}
+                                                fill
+                                                className="object-cover z-0 blur-sm"
+                                                data-ai-hint={office.imageHint}
+                                            />
+                                            <div className="absolute inset-0 bg-black/50 z-10"></div>
+                                            <CardContent className="p-6 relative z-20">
                                                 <CardTitle className="text-xl mb-2">{office.title}</CardTitle>
-                                                <p className="text-muted-foreground">{office.address}</p>
+                                                <p className="text-white/90">{office.address}</p>
                                             </CardContent>
                                         </Card>
                                     )
-                                })}
-                            </div>
+                                }
+                                return (
+                                    <Card key={index} className="overflow-hidden">
+                                        <CardContent className="p-6">
+                                            <CardTitle className="text-xl mb-2">{office.title}</CardTitle>
+                                            <p className="text-muted-foreground">{office.address}</p>
+                                        </CardContent>
+                                    </Card>
+                                )
+                            })}
                         </div>
-                    </AnimateOnScroll>
+                    </div>
                 </div>
             </div>
         </div>
