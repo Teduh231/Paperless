@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Hospital } from 'lucide-react';
 
 const clients = [
   { count: 2, type: 'Type A Hospitals' },
@@ -26,9 +27,12 @@ export function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {clients.map((client, index) => (
-            <div key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-black/20 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10">
-              <p className="text-4xl font-bold text-white">{client.count}</p>
-              <p className="text-lg text-gray-200">{client.type}</p>
+            <div key={index} className="p-8 transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 flex flex-col items-center justify-center gap-4">
+              <Hospital className="w-12 h-12 text-white/90" />
+              <div>
+                <p className="text-4xl font-bold text-white">{client.count}</p>
+                <p className="text-lg text-gray-200">{client.type}</p>
+              </div>
             </div>
           ))}
         </div>
