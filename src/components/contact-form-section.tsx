@@ -15,16 +15,19 @@ import {
   FormMessage,
 } from "@/components/ui/form"
 import { Input } from "@/components/ui/input"
-import { GlassCard } from "@/components/ui/glass-card"
+import { Textarea } from "@/components/ui/textarea"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { useToast } from "@/hooks/use-toast"
+import { Mail, Phone } from "lucide-react"
 
 const formSchema = z.object({
-  firstName: z.string().min(1, "First name is required"),
-  lastName: z.string().min(1, "Last name is required"),
-  phone: z.string().min(1, "Phone number is required"),
+  fullName: z.string().min(1, "Full name is required"),
   email: z.string().email("Invalid email address"),
-  position: z.string().min(1, "Position is required"),
-  hospitalName: z.string().min(1, "Hospital name is required"),
+  phone: z.string().min(1, "Phone number is required"),
+  company: z.string().min(1, "Company is required"),
+  inquiry: z.string().min(1, "Inquiry is required"),
+  budget: z.string().min(1, "Budget is required"),
+  message: z.string().min(1, "Message is required"),
 })
 
 export function ContactFormSection() {
@@ -33,126 +36,169 @@ export function ContactFormSection() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      firstName: "",
-      lastName: "",
-      phone: "",
+      fullName: "",
       email: "",
-      position: "",
-      hospitalName: "",
+      phone: "",
+      company: "",
+      inquiry: "",
+      budget: "",
+      message: "",
     },
   })
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values)
     toast({
-        title: "Form Submitted!",
-        description: "We've received your information and will be in touch shortly.",
+        title: "Message Sent!",
+        description: "We've received your inquiry and will be in touch shortly.",
       })
       form.reset();
   }
 
   return (
-    <section id="contact-form" className="w-full py-16">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <GlassCard className="p-8 md:p-12">
-            <div className="text-center mb-8">
-                <h2 className="text-3xl font-bold text-foreground">Hubungi Kami</h2>
-                <p className="text-muted-foreground mt-2">Silahkan isi data kontak anda dengan benar, agar bisa kami hubungi kembali</p>
-            </div>
-            <Form {...form}>
-            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <FormField
-                        control={form.control}
-                        name="firstName"
-                        render={({ field }) => (
-                        <FormItem>
-                            <FormLabel>First Name *</FormLabel>
-                            <FormControl>
-                            <Input placeholder="First" {...field} />
-                            </FormControl>
-                            <FormMessage />
-                        </FormItem>
-                        )}
-                    />
-                    <FormField
-                        control={form.control}
-                        name="lastName"
-                        render={({ field }) => (
-                        <FormItem>
-                            <FormLabel>Last Name *</FormLabel>
-                            <FormControl>
-                            <Input placeholder="Last" {...field} />
-                            </FormControl>
-                            <FormMessage />
-                        </FormItem>
-                        )}
-                    />
+    <div className="bg-muted/50 p-8 rounded-lg">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+            <div className="flex items-center gap-3">
+                <Mail className="w-6 h-6 text-primary" />
+                <div>
+                    <p className="font-semibold">Email</p>
+                    <p className="text-muted-foreground">contact@paperlesshospital.id</p>
                 </div>
-
+            </div>
+            <div className="flex items-center gap-3">
+                <Phone className="w-6 h-6 text-primary" />
+                <div>
+                    <p className="font-semibold">Whatsapp</p>
+                    <p className="text-muted-foreground">+6285296113088 (chat only)</p>
+                </div>
+            </div>
+        </div>
+        <p className="text-muted-foreground mb-8">
+            Tell us what you need by filling out the form below, and our expert solutions team will get back to you within 1-24 working hours. We're excited to help turn your vision into reality!
+        </p>
+        <Form {...form}>
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <FormField
                     control={form.control}
-                    name="phone"
+                    name="fullName"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Phone Number *</FormLabel>
+                        <FormLabel>Full Name</FormLabel>
                         <FormControl>
-                        <Input placeholder="+62 852-9611-3088" {...field} />
+                        <Input placeholder="Enter name" {...field} />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
                     )}
                 />
-
                 <FormField
                     control={form.control}
                     name="email"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Email *</FormLabel>
+                        <FormLabel>Email</FormLabel>
                         <FormControl>
-                        <Input placeholder="your.email@example.com" {...field} />
+                        <Input placeholder="Enter work email" {...field} />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
                     )}
                 />
-
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <FormField
                     control={form.control}
-                    name="position"
+                    name="phone"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Position *</FormLabel>
+                        <FormLabel>Phone Number</FormLabel>
                         <FormControl>
-                        <Input placeholder="Your position" {...field} />
+                        <Input placeholder="Enter phone number" {...field} />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
                     )}
                 />
-
                 <FormField
                     control={form.control}
-                    name="hospitalName"
+                    name="company"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Hospital Name *</FormLabel>
+                        <FormLabel>Company</FormLabel>
                         <FormControl>
-                        <Input placeholder="Hospital name" {...field} />
+                        <Input placeholder="Enter company" {...field} />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
                     )}
                 />
-                
-                <div className="text-center">
-                    <Button type="submit" size="lg">Submit</Button>
-                </div>
-            </form>
-            </Form>
-        </GlassCard>
-      </div>
-    </section>
+            </div>
+            <FormField
+                control={form.control}
+                name="inquiry"
+                render={({ field }) => (
+                <FormItem>
+                    <FormLabel>Inquiry</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                    <FormControl>
+                        <SelectTrigger>
+                        <SelectValue placeholder="Select inquiry" />
+                        </SelectTrigger>
+                    </FormControl>
+                    <SelectContent>
+                        <SelectItem value="demo">Request a Demo</SelectItem>
+                        <SelectItem value="pricing">Pricing Information</SelectItem>
+                        <SelectItem value="support">Technical Support</SelectItem>
+                        <SelectItem value="other">Other</SelectItem>
+                    </SelectContent>
+                    </Select>
+                    <FormMessage />
+                </FormItem>
+                )}
+            />
+             <FormField
+                control={form.control}
+                name="budget"
+                render={({ field }) => (
+                <FormItem>
+                    <FormLabel>Budget</FormLabel>
+                    <Select onValueChange={field.onChange} defaultValue={field.value}>
+                    <FormControl>
+                        <SelectTrigger>
+                        <SelectValue placeholder="Select budget" />
+                        </SelectTrigger>
+                    </FormControl>
+                    <SelectContent>
+                        <SelectItem value="<10k">&lt; $10,000</SelectItem>
+                        <SelectItem value="10k-50k">$10,000 - $50,000</SelectItem>
+                        <SelectItem value="50k-100k">$50,000 - $100,000</SelectItem>
+                        <SelectItem value=">100k">$100,000+</SelectItem>
+                    </SelectContent>
+                    </Select>
+                    <FormMessage />
+                </FormItem>
+                )}
+            />
+            <FormField
+                control={form.control}
+                name="message"
+                render={({ field }) => (
+                <FormItem>
+                    <FormLabel>Message</FormLabel>
+                    <FormControl>
+                    <Textarea placeholder="Enter Message" {...field} rows={4} />
+                    </FormControl>
+                    <FormMessage />
+                </FormItem>
+                )}
+            />
+            
+            <div>
+                <Button type="submit" size="lg" className="w-full">Send Message</Button>
+            </div>
+        </form>
+        </Form>
+    </div>
   )
 }
