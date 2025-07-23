@@ -22,10 +22,10 @@ export function SolutionsSection() {
   return (
     <section id="solusi" className="w-full py-16 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-1 gap-8">
+        <div className="flex flex-col md:flex-row gap-8">
           {solutions.map((solution, index) => (
-             <GlassCard key={index} className="p-6 flex flex-col md:flex-row items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-8">
-                <div className="md:w-1/2">
+             <GlassCard key={index} className="p-6 flex flex-col items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-8 md:w-1/2">
+                <div>
                   <Image 
                     src={solution.image}
                     alt={solution.alt}
@@ -35,7 +35,7 @@ export function SolutionsSection() {
                     data-ai-hint={solution['data-ai-hint']}
                   />
                 </div>
-                <div className="md:w-1/2">
+                <div>
                   <h3 className="text-2xl font-bold text-foreground mb-4">{solution.title}</h3>
                   <p className="text-muted-foreground">{solution.description}</p>
                 </div>
