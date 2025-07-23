@@ -1,3 +1,4 @@
+
 import { ContactFormSection } from '@/components/contact-form-section';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
@@ -48,9 +49,8 @@ export default function ContactPage() {
                                         <Image 
                                             src={office.image}
                                             alt={office.title}
-                                            layout="fill"
-                                            objectFit="cover"
-                                            className="z-0"
+                                            fill
+                                            className="object-cover z-0"
                                             data-ai-hint={office.imageHint}
                                         />
                                         <div className="absolute inset-0 bg-black/50 z-10"></div>
