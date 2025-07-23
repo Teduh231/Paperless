@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const solutions = [
   {
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1666597107756-ef489e9f1f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnRpZmljaWFsfGVufDB8fHx8MTc1MzIzOTgzNnww&ixlib=rb-4.1.0&q=80&w=1080",
     alt: "AI Insurance Claim Document Compliance Check",
     "data-ai-hint": "dashboard compliance",
     title: "AI Insurance Claim Document Compliance Check",
