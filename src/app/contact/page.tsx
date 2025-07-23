@@ -6,7 +6,7 @@ const offices = [
     {
       title: 'Head Office',
       address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-      image: 'https://placehold.co/300x100.png',
+      image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib2R5JTIwbGVhc2luZ3xlbnwwfHx8fDE3NTM0Mjg3MDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
       imageHint: 'office building'
     },
     {
