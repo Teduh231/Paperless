@@ -18,9 +18,8 @@ export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mt-12 flex h-16 items-center justify-between rounded-2xl border bg-background/80 px-6 backdrop-blur-lg shadow-lg">
+    <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/80 backdrop-blur-lg border-b">
+        <div className="container mx-auto flex h-16 items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
             <Hospital className="h-7 w-7 text-primary" />
             <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
@@ -77,7 +76,6 @@ export function Header() {
             </Sheet>
           </div>
         </div>
-      </div>
     </header>
   );
 }

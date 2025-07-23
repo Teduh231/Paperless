@@ -23,7 +23,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased relative">
         <Header />
-        <main className="relative z-10">
+        <main className="relative z-10 pt-16">
           {children}
         </main>
         <Footer />
