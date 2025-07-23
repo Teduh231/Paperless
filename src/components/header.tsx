@@ -23,7 +23,7 @@ export function Header() {
         <div className="mt-12 flex h-16 items-center justify-between rounded-2xl border bg-background/80 px-6 backdrop-blur-lg shadow-lg">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
             <Hospital className="h-7 w-7 text-primary" />
-            <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
+            <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
@@ -53,7 +53,7 @@ export function Header() {
                   <SheetTitle>
                     <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false} onClick={() => setIsMenuOpen(false)}>
                       <Hospital className="h-7 w-7 text-primary" />
-                      <span className="text-xl font-bold text-foreground">Liquid Paperless</span>
+                      <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
                     </Link>
                   </SheetTitle>
                 </SheetHeader>
