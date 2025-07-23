@@ -6,7 +6,7 @@ const offices = [
     {
       title: 'Head Office',
       address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-      image: '/Gits-main_offic.png',
+      image: '/Gits-main_office.png',
       imageHint: 'office building'
     },
     {
