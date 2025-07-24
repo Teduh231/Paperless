@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export function ServicesSection() {
     return (
-        <section id="services" className="w-full py-16 relative text-white">
+        <section id="services" className="w-full py-16 relative text-white pt-32">
             <Image
                 src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753395021/Gemini_Generated_Image_msxxcjmsxxcjmsxx_ikob7n.png"
                 alt="Healthcare programmers"

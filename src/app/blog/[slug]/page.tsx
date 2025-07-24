@@ -12,7 +12,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   }
 
   return (
-    <div className="pt-32 container">
+    <div className="container pt-32">
       <div className="px-4 sm:px-6 lg:px-8">
         <article>
           <header className="mb-12 text-center">

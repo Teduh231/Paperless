@@ -32,7 +32,7 @@ const offices = [
 
 export default function ContactPage() {
     return (
-        <div className="pt-32 container">
+        <div className="container pt-32">
             <div className="px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
 
