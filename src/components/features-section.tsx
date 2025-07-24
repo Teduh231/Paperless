@@ -55,7 +55,7 @@ export function FeaturesSection() {
           </div>
           <GlassCard className="p-4">
             <Image 
-              src="https://res.cloudinary.com/demo/image/upload/v1720412328/medical-doctor.jpg"
+              src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360531/Gemini_Generated_Image_hjggp6hjggp6hjgg_pmoovu.png"
               alt="Clinical Workflow"
               width={600}
               height={400}
