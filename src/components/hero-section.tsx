@@ -1,27 +1,28 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { GlassCard } from '@/components/ui/glass-card';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full flex items-center justify-center min-h-screen overflow-hidden pt-16">
+    <section className="relative w-full flex items-center justify-center min-h-screen overflow-hidden text-white">
       <div className="absolute inset-0 z-0">
-        <div className="jumbo absolute -inset-[10px]"></div>
-        <div className="wave-bg">
-            <div className="wave"></div>
-            <div className="wave"></div>
-            <div className="wave"></div>
-        </div>
+        <Image
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg"
+          alt="Hospital background"
+          layout="fill"
+          objectFit="cover"
+          className="z-0"
+          data-ai-hint="hospital building"
+        />
+        <div className="absolute inset-0 bg-black/60 z-10"></div>
       </div>
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground leading-tight tracking-tighter">
+      <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 className="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter">
           Faster Claims for Better Patient Care
         </h1>
-        <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground">
+        <p className="mt-6 max-w-3xl mx-auto text-lg text-white/80">
           Our AI platform achieves this through features like AI medical scribes, automated document verification, and precise insurance budget control using grouper rates, optimizing the entire process for the benefit of both patients and healthcare providers.
         </p>
-        <div className="mt-8 flex justify-center gap-4">
+        <div className="mt-8 mb-24 flex justify-center gap-4">
           <Button size="lg">Get Your Demo</Button>
         </div>
       </div>
