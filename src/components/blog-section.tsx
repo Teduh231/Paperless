@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { GlassCard } from '@/components/ui/glass-card';
 import { Button } from '@/components/ui/button';
@@ -6,15 +7,26 @@ import { blogPosts, slugify } from '@/lib/blog-data';
 
 export function BlogSection() {
   return (
-    <section className="w-full py-16 pt-32">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative w-full py-16 pt-32 text-white">
+       <div className="absolute inset-0">
+        <Image
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753401230/Gemini_Generated_Image_z9rpujz9rpujz9rp_1_fsvkx9.png"
+          alt="Blog background"
+          layout="fill"
+          objectFit="cover"
+          className="z-0"
+          data-ai-hint="library books"
+        />
+        <div className="absolute inset-0 bg-black/60 z-10"></div>
+      </div>
+      <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground">Our Blog</h1>
-          <p className="mt-4 text-lg text-muted-foreground">Insights and news from the front lines of healthcare innovation.</p>
+          <h1 className="text-4xl md:text-5xl font-bold">Our Blog</h1>
+          <p className="mt-4 text-lg text-gray-200">Insights and news from the front lines of healthcare innovation.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogPosts.map((post, index) => (
-            <GlassCard key={index} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105">
+            <GlassCard key={index} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 text-foreground">
               <Link href={`/blog/${slugify(post.title)}`} className="block">
                 <Image
                   src={post.image}
