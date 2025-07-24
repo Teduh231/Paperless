@@ -5,25 +5,11 @@ import Link from 'next/link';
 
 const teamMembers = [
   {
-    name: "Dr. Evelyn Reed",
-    role: "Co-Founder & CEO",
-    image: "https://placehold.co/200x200.png",
-    "data-ai-hint": "professional woman",
-    bio: "A former chief medical officer with 20 years of experience, Evelyn provides the clinical vision for our products."
-  },
-  {
     name: "Tri Wahyudi",
     role: "Founder & CEO",
     image: "https://placehold.co/200x200.png",
     "data-ai-hint": "professional man",
     bio: "Visionary leader with a passion for transforming Indonesian healthcare through innovative digital solutions."
-  },
-  {
-    name: "Isabella Rossi",
-    role: "Head of Product",
-    image: "https://placehold.co/200x200.png",
-    "data-ai-hint": "smiling woman",
-    bio: "With a background in UX and hospital administration, Isabella ensures our solutions are user-friendly and effective."
   }
 ]
 
