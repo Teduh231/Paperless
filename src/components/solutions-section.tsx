@@ -29,8 +29,8 @@ export function SolutionsSection() {
                   <Image 
                     src={solution.image}
                     alt={solution.alt}
-                    width={600}
-                    height={400}
+                    width={1280}
+                    height={760}
                     className="rounded-lg"
                     data-ai-hint={solution['data-ai-hint']}
                   />

@@ -11,7 +11,7 @@ export function CtaSection() {
             <div className="wave"></div>
         </div>
       </div>
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center pt-16">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground">Start Optimizing Your Workflow Today – Get Started with PaperlessHospital!</h2>
         <div className="mt-8">
           <Button size="lg" variant="secondary">Get Started</Button>
