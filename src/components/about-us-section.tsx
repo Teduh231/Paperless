@@ -3,7 +3,7 @@ import { GlassCard } from '@/components/ui/glass-card';
 
 export function AboutUsSection() {
   return (
-    <section id="about" className="w-full py-16 pt-32 bg-muted">
+    <section id="about" className="w-full py-24 pt-32 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground">Our Story</h1>
