@@ -33,7 +33,11 @@ export function Header() {
 
   return (
     <header className={cn(
-      "fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/80 backdrop-blur-lg border-b"
+      "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      {
+        'bg-transparent': !hasScrolled,
+        'bg-background/80 backdrop-blur-lg border-b': hasScrolled,
+      }
     )}>
         <div className="container mx-auto flex h-16 items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
@@ -45,14 +49,17 @@ export function Header() {
                 data-ai-hint="logo hospital"
                 className="bg-white rounded-md"
               />
-            <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
+            <span className={cn("text-xl font-bold", hasScrolled ? 'text-foreground' : 'text-white')}>Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                className={cn(
+                  "text-sm font-medium transition-colors hover:text-primary",
+                  hasScrolled ? 'text-muted-foreground hover:text-foreground' : 'text-white/80 hover:text-white'
+                  )}
                 prefetch={false}
               >
                 {link.label}
@@ -65,8 +72,8 @@ export function Header() {
           <div className="lg:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-foreground" />
+                <Button variant="ghost" size="icon" className={cn(hasScrolled ? 'text-foreground' : 'text-white hover:bg-white/10')}>
+                  <Menu className="h-6 w-6" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
               </SheetTrigger>
