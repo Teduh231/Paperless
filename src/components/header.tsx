@@ -14,6 +14,7 @@ const navLinks = [
   { href: '/services', label: 'Services' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
+  { href: '/glass-effect-preview', label: 'Glass Preview' },
 ];
 
 export function Header() {
