@@ -38,7 +38,7 @@ export function PortfolioSection() {
     <section className="w-full py-16">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-white">Portfolio</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Portfolio</h2>
         </div>
         <Carousel
           opts={{
@@ -50,7 +50,7 @@ export function PortfolioSection() {
             {portfolioItems.map((item, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                  <GlassCard className="p-6 flex flex-col items-center justify-center h-full text-center text-white">
+                  <GlassCard className="p-6 flex flex-col items-center justify-center h-full text-center text-foreground">
                     <Image
                       src={item.image}
                       alt={item.alt}

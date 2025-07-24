@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { PortfolioSection } from './portfolio-section';
 
 export function HeroSection() {
   return (
@@ -31,9 +30,6 @@ export function HeroSection() {
         <div className="mt-8 flex justify-center gap-4">
           <Button size="lg">Get Your Demo</Button>
         </div>
-      </div>
-      <div className="relative z-20 w-full pb-16">
-        <PortfolioSection />
       </div>
     </section>
   );
