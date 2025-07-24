@@ -36,7 +36,7 @@ export function Header() {
       "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
       {
         'bg-transparent': !hasScrolled,
-        'bg-navy/90 backdrop-blur-lg': hasScrolled,
+        'bg-accent/90 backdrop-blur-lg': hasScrolled,
       }
     )}>
         <div className="container mx-auto flex h-16 items-center justify-between px-6">

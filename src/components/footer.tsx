@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export function Footer() {
   return (
-    <footer className="relative z-10 bg-navy text-white pt-24">
+    <footer className="relative z-10 bg-accent text-white pt-24">
       <div className="wave-bg -top-20">
           <div className="wave"></div>
           <div className="wave"></div>
