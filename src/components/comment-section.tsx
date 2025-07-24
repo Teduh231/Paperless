@@ -66,7 +66,7 @@ export function CommentSection() {
 
   return (
     <section id="comments" className="w-full py-16 mt-12 border-t">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl font-bold text-foreground mb-8">Comments</h2>
         
         <div className="space-y-8 mb-12">

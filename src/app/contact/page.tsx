@@ -33,7 +33,7 @@ const offices = [
 export default function ContactPage() {
     return (
         <div className="pt-32">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
 
                     {/* Left Column: Form */}
@@ -56,7 +56,7 @@ export default function ContactPage() {
                                                 src={office.image}
                                                 alt={office.title}
                                                 fill
-                                                className="object-cover z-0 blur-sm"
+                                                className="object-cover z-0"
                                                 data-ai-hint={office.imageHint}
                                             />
                                             <div className="absolute inset-0 bg-black/50 z-10"></div>
