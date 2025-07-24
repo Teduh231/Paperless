@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const solutions = [
   {
-    image: "https://res.cloudinary.com/demo/image/upload/v1720412328/dashboard-compliance.jpg",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360531/Gemini_Generated_Image_hjggp6hjggp6hjgg_pmoovu.png",
     alt: "AI Insurance Claim Document Compliance Check",
     "data-ai-hint": "dashboard compliance",
     title: "AI Insurance Claim Document Compliance Check",
