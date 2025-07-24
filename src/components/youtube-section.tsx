@@ -1,3 +1,4 @@
+
 import { GlassCard } from "@/components/ui/glass-card";
 import Image from "next/image";
 
@@ -17,7 +18,7 @@ export function YoutubeSection() {
                     <div className="aspect-w-16 aspect-h-9">
                         <iframe 
                             className="w-full h-full rounded-lg"
-                            src="https://www.youtube.com/embed/XbXZ413O_9E?si=wKhbl4SN6JtLbqpq" 
+                            src="https://www.youtube.com/embed/sKmNkXbFv98?si=PpOfJN0-kSPIbfMO" 
                             title="YouTube video player" 
                             frameBorder="0" 
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
