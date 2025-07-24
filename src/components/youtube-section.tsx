@@ -26,18 +26,17 @@ export function YoutubeSection() {
                             allowFullScreen>
                         </iframe>
                     </div>
-                    {videos.map((video, index) => (
-                        <GlassCard key={index} className="p-4 relative group cursor-pointer overflow-hidden rounded-2xl transition-transform duration-300 hover:scale-105">
-                            <Image 
-                                src={video.image}
-                                alt={video.alt}
-                                width={600}
-                                height={400}
-                                className="rounded-lg w-full h-auto"
-                                data-ai-hint={video['data-ai-hint']}
-                            />
-                        </GlassCard>
-                    ))}
+                    <div className="aspect-w-16 aspect-h-9">
+                        <iframe 
+                            className="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/embed/XbXZ413O_9E?si=wKhbl4SN6JtLbqpq" 
+                            title="YouTube video player" 
+                            frameBorder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerPolicy="strict-origin-when-cross-origin" 
+                            allowFullScreen>
+                        </iframe>
+                    </div>
                 </div>
             </div>
         </section>
