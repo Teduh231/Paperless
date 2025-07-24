@@ -5,7 +5,7 @@ import { GlassCard } from '@/components/ui/glass-card';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full pt-32 pb-32 overflow-hidden">
+    <section className="relative w-full flex items-center justify-center min-h-screen overflow-hidden pt-16">
       <div className="absolute inset-0 z-0">
         <div className="jumbo absolute -inset-[10px]"></div>
         <div className="wave-bg">
