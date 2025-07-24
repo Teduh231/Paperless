@@ -25,7 +25,7 @@ export function ServicesSection() {
                             <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
                         </div>
                     </div>
-                    <GlassCard className="p-2 aspect-w-16 aspect-h-9">
+                    <GlassCard className="p-2 h-96">
                         <iframe 
                             className="w-full h-full rounded-lg"
                             src="https://www.youtube.com/embed/vV3P9yZ4mks?si=fhvhcxEZ6oC7LSIE" 
