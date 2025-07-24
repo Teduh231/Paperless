@@ -6,7 +6,7 @@ export function HeroSection() {
     <section className="relative w-full flex items-center justify-center min-h-screen overflow-hidden text-white">
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg"
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753359720/gemini_generated_image_3zmefo3zmefo3zme_720_y3jg3l.jpg"
           alt="Hospital background"
           layout="fill"
           objectFit="cover"
