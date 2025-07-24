@@ -12,6 +12,7 @@ export default function Home() {
     <div className="flex flex-col items-center overflow-x-hidden">
       <Header />
       <HeroSection />
+      <PortfolioSection />
       <div className="w-full">
         <ClientsSection />
       </div>
@@ -22,7 +23,6 @@ export default function Home() {
       <div className="w-full">
         <YoutubeSection />
       </div>
-      <PortfolioSection />
       <div className="w-full">
         <CtaSection />
       </div>
