@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { GlassCard } from '@/components/ui/glass-card';
 
@@ -6,19 +7,28 @@ export function AboutUsSection() {
     <section id="about" className="w-full py-24 pt-32 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground">Our Story</h1>
-          <p className="mt-4 text-lg text-muted-foreground">The journey to a paperless future in healthcare.</p>
+          <h1 className="text-4xl md:text-5xl font-bold text-foreground">Tentang Kami: PaperlessHospital.ID</h1>
         </div>
         <GlassCard className="p-8 md:p-12">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-bold text-foreground mb-4">Born from Necessity</h2>
               <p className="text-muted-foreground mb-6">
-                PaperlessHospital was founded in 2022 by a diverse team of clinicians, hospital administrators, and tech visionaries who shared a common frustration: the overwhelming burden of paperwork in modern healthcare. We saw firsthand how valuable time was being diverted from patient care to administrative tasks, and we knew there had to be a better way.
+                Di PaperlessHospital.ID, kami percaya bahwa teknologi adalah kunci untuk merevolusi layanan kesehatan. Kami adalah tim inovator yang bersemangat, berdedikasi untuk meningkatkan efisiensi, akurasi, dan kualitas perawatan pasien di rumah sakit dan klinik di seluruh Indonesia.
               </p>
-              <p className="text-muted-foreground">
-                Driven by a passion for innovation and a commitment to improving healthcare outcomes, we set out to create a solution that would not only digitize medical records but also intelligently automate and streamline the entire clinical documentation process. Our goal was to build a platform that was powerful yet intuitive, capable of integrating seamlessly into existing hospital workflows.
-              </p>
+              <div className="space-y-4">
+                <div>
+                  <h3 className="text-2xl font-bold text-foreground mb-2">Misi Kami</h3>
+                  <p className="text-muted-foreground">
+                    Misi kami adalah memberdayakan fasilitas kesehatan dengan solusi digital terdepan yang mengoptimalkan alur kerja klinis, meningkatkan presisi dokumentasi medis, dan memastikan kepatuhan klaim asuransi. Kami bertujuan untuk mengurangi beban administratif, memungkinkan para profesional medis untuk fokus sepenuhnya pada yang terpenting: merawat pasien.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-foreground mb-2">Visi Kami</h3>
+                  <p className="text-muted-foreground">
+                    Kami membayangkan masa depan di mana setiap rumah sakit dan klinik di Indonesia beroperasi dengan efisiensi maksimal, didukung oleh teknologi cerdas yang intuitif dan terintegrasi. PaperlessHospital.ID hadir untuk mewujudkan visi tersebut, membangun ekosistem kesehatan yang lebih baik dan lebih responsif untuk semua.
+                  </p>
+                </div>
+              </div>
             </div>
             <div className="relative h-80 rounded-lg overflow-hidden">
                 <div className="jumbo absolute -inset-[10px]"></div>
