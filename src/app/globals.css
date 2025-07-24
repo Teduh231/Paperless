@@ -73,6 +73,11 @@
   @apply backdrop-blur-lg bg-white/10 border border-white/20 shadow-xl rounded-2xl;
 }
 
+.glass-button {
+  @apply backdrop-blur-sm bg-white/20 border border-white/30 shadow-lg text-white hover:bg-white/30;
+}
+
+
 .jumbo {
   @apply absolute -inset-[10px] bg-gradient-to-tr from-primary/30 to-secondary/30 opacity-50 blur-2xl;
   animation: blob 7s infinite;

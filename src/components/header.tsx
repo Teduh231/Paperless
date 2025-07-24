@@ -66,7 +66,7 @@ export function Header() {
             ))}
           </nav>
           <div className="hidden lg:flex items-center">
-            <Button>Get Your Demo</Button>
+            <Button className={cn(!hasScrolled && "glass-button")}>Get Your Demo</Button>
           </div>
           <div className="lg:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
