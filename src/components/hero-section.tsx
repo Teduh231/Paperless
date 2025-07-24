@@ -1,6 +1,5 @@
 
 import { Button } from '@/components/ui/button';
-import { PortfolioSection } from './portfolio-section';
 
 export function HeroSection() {
   return (
@@ -20,9 +19,6 @@ export function HeroSection() {
           <Button size="lg">Get Your Demo</Button>
           <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-black">Learn More</Button>
         </div>
-      </div>
-      <div className="relative z-20 w-full mt-16 pb-[100px]">
-        <PortfolioSection />
       </div>
     </section>
   );

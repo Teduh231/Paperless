@@ -31,7 +31,7 @@ const portfolioItems = [
 
 export function PortfolioSection() {
   return (
-    <section className="w-full py-8">
+    <section className="w-full py-8 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center">
             {portfolioItems.map((item, index) => (
