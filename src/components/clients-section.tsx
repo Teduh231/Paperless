@@ -12,7 +12,7 @@ export function ClientsSection() {
     <section id="klien" className="relative w-full text-white h-[820px] flex items-center">
         <div className="absolute inset-0">
             <Image
-            src="https://res.cloudinary.com/demo/image/upload/v1720412328/hospital-building.jpg"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg"
             alt="Hospital building background"
             layout="fill"
             objectFit="cover"
