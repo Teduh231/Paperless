@@ -36,7 +36,7 @@ export function Header() {
       "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
       {
         'bg-transparent': !hasScrolled,
-        'bg-background/80 backdrop-blur-lg border-b': hasScrolled,
+        'bg-navy/90 backdrop-blur-lg border-b border-white/20': hasScrolled,
       }
     )}>
         <div className="container mx-auto flex h-16 items-center justify-between px-6">
@@ -49,7 +49,7 @@ export function Header() {
                 data-ai-hint="logo hospital"
                 className="bg-white rounded-md"
               />
-            <span className={cn("text-xl font-bold", hasScrolled ? 'text-foreground' : 'text-white')}>Paperless Hospital</span>
+            <span className={cn("text-xl font-bold text-white")}>Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
@@ -57,8 +57,7 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-sm font-medium transition-colors hover:text-primary",
-                  hasScrolled ? 'text-muted-foreground hover:text-foreground' : 'text-white/80 hover:text-white'
+                  "text-sm font-medium transition-colors text-white/80 hover:text-white"
                   )}
                 prefetch={false}
               >
@@ -72,7 +71,7 @@ export function Header() {
           <div className="lg:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className={cn(hasScrolled ? 'text-foreground' : 'text-white hover:bg-white/10')}>
+                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
                   <Menu className="h-6 w-6" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
