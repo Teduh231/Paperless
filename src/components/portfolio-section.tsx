@@ -1,3 +1,4 @@
+
 import * as React from "react"
 import {
   Carousel,
@@ -11,19 +12,24 @@ import Image from "next/image"
 
 const portfolioItems = [
   {
-    image: "/slaunchpad.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-1-300x293_akrwtw.png",
     alt: "SLaunchpad AI",
     title: "1st Winner"
   },
   {
-    image: "/healththon.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/logo-300x139_qr121m.png",
     alt: "Healththon",
     title: "Finalist"
   },
   {
-    image: "/google-for-startups.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360269/por-3-300x279_ysphp7.png",
     alt: "AI Academy for Startups APAC",
     title: "One of the two Indonesian startups that are part of the Google AI Academy APAC"
+  },
+  {
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-4-300x175_ysi87g.png",
+    alt: "Another Achievement",
+    title: "Another Achievement"
   }
 ]
 
