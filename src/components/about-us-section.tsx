@@ -5,7 +5,7 @@ export function AboutUsSection() {
   return (
     <section 
       id="about" 
-      className="relative w-full min-h-[80vh] py-24 flex items-center justify-center text-white text-center"
+      className="relative w-full min-h-screen py-48 flex items-center justify-center text-white text-center"
     >
       <div className="absolute inset-0">
         <Image
