@@ -23,7 +23,7 @@ export function AboutUsSection() {
             <div className="relative h-80 rounded-lg overflow-hidden">
                 <div className="jumbo absolute -inset-[10px]"></div>
                 <Image
-                    src="https://placehold.co/600x400.png"
+                    src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753398785/Gemini_Generated_Image_j3vplqj3vplqj3vp_fkpn6c.png"
                     alt="Our Team"
                     width={600}
                     height={400}
