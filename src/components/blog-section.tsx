@@ -26,7 +26,7 @@ export function BlogSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogPosts.map((post, index) => (
-            <GlassCard key={index} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 text-foreground">
+            <GlassCard key={index} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105">
               <Link href={`/blog/${slugify(post.title)}`} className="block">
                 <Image
                   src={post.image}
@@ -37,15 +37,15 @@ export function BlogSection() {
                   data-ai-hint={post['data-ai-hint']}
                 />
               </Link>
-              <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-xl font-bold text-foreground mb-2">
+              <div className="p-6 flex flex-col flex-grow text-white">
+                <h3 className="text-xl font-bold text-white mb-2">
                     <Link href={`/blog/${slugify(post.title)}`} className="hover:text-primary transition-colors">{post.title}</Link>
                 </h3>
-                <p className="text-muted-foreground text-sm mb-4 flex-grow">{post.excerpt}</p>
-                <div className="text-sm text-muted-foreground mt-auto mb-4">
+                <p className="text-gray-200 text-sm mb-4 flex-grow">{post.excerpt}</p>
+                <div className="text-sm text-gray-300 mt-auto mb-4">
                   <span>By {post.author}</span> &middot; <span>{post.date}</span>
                 </div>
-                <Button asChild variant="link" className="p-0 justify-start h-auto">
+                <Button asChild variant="link" className="p-0 justify-start h-auto text-white">
                   <Link href={`/blog/${slugify(post.title)}`}>Read More &rarr;</Link>
                 </Button>
               </div>
