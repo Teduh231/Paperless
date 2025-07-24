@@ -15,6 +15,11 @@ export function HeroSection() {
         />
         <div className="absolute inset-0 bg-black/60 z-10"></div>
       </div>
+      <div className="wave-bg">
+          <div className="wave"></div>
+          <div className="wave"></div>
+          <div className="wave"></div>
+      </div>
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter">
           Faster Claims for Better Patient Care
