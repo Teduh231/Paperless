@@ -1,14 +1,24 @@
 import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
+import Image from "next/image";
 
 export function ServicesSection() {
     return (
-        <section id="services" className="w-full py-16">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="services" className="w-full py-16 relative text-white">
+            <Image
+                src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753395021/Gemini_Generated_Image_msxxcjmsxxcjmsxx_ikob7n.png"
+                alt="Healthcare programmers"
+                layout="fill"
+                objectFit="cover"
+                className="z-0"
+                data-ai-hint="programmers healthcare"
+            />
+            <div className="absolute inset-0 bg-black/60 z-10"></div>
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
                 <div className="grid md:grid-cols-2 gap-16 items-center">
                     <div>
-                        <h1 className="text-4xl md:text-5xl font-bold text-foreground">Penyuplai Tenaga Ahli Programmer Kesehatan</h1>
-                        <p className="mt-4 text-lg text-muted-foreground">
+                        <h1 className="text-4xl md:text-5xl font-bold">Penyuplai Tenaga Ahli Programmer Kesehatan</h1>
+                        <p className="mt-4 text-lg text-gray-200">
                             Kami mengkhususkan diri dalam menyediakan tenaga ahli programmer yang berpengalaman serta implementasi kecerdasan artifisial (AI) di rumah sakit.
                         </p>
                         <div className="mt-8">
