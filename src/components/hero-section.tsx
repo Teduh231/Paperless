@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 export function HeroSection() {
   return (
     <section 
-      className="relative w-full bg-cover bg-center bg-no-repeat text-white h-[80vh] flex flex-col" 
+      className="relative w-full bg-cover bg-center bg-no-repeat text-white h-[70vh] flex flex-col" 
       style={{ backgroundImage: "url('https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg')" }}
     >
       <div className="absolute inset-0 bg-black/60 z-10"></div>
