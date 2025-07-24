@@ -33,6 +33,9 @@ export function PortfolioSection() {
   return (
     <section className="w-full py-8 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-8">
+            <h3 className="text-lg text-muted-foreground font-semibold">Beberapa startup yang pernah kami bantu</h3>
+        </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center">
             {portfolioItems.map((item, index) => (
                 <div key={index} className="flex justify-center">
