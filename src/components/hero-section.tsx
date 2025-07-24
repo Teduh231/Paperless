@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full flex flex-col items-center justify-center min-h-screen overflow-hidden text-white pt-24">
+    <section className="relative w-full flex flex-col items-center justify-center h-[80vh] overflow-hidden text-white pt-24">
       <div className="absolute inset-0 z-0">
         <Image
           src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753359720/gemini_generated_image_3zmefo3zmefo3zme_720_y3jg3l.jpg"
