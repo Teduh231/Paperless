@@ -1,10 +1,12 @@
+
 'use client';
 
 import { useState } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Hospital } from 'lucide-react';
+import { Menu } from 'lucide-react';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '/', label: 'Homepage' },
@@ -21,7 +23,14 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/80 backdrop-blur-lg border-b">
         <div className="container mx-auto flex h-16 items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
-            <Hospital className="h-7 w-7 text-primary" />
+            <Image 
+                src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352428/paperless-logo_1_o7mppb.jpg"
+                alt="Paperless Hospital Logo"
+                width={32}
+                height={32}
+                data-ai-hint="logo hospital"
+                className="bg-white rounded-md"
+              />
             <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
@@ -50,7 +59,14 @@ export function Header() {
               <SheetContent side="right" className="bg-background/80 backdrop-blur-xl">
                 <SheetHeader>
                     <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false} onClick={() => setIsMenuOpen(false)}>
-                      <Hospital className="h-7 w-7 text-primary" />
+                      <Image 
+                        src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352428/paperless-logo_1_o7mppb.jpg"
+                        alt="Paperless Hospital Logo"
+                        width={32}
+                        height={32}
+                        data-ai-hint="logo hospital"
+                        className="bg-white rounded-md"
+                      />
                       <SheetTitle>
                         <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
                       </SheetTitle>

@@ -33,7 +33,7 @@ export function BenefitsSection() {
                 <div className="absolute top-0 left-0 w-24 h-24 bg-primary/20 rounded-2xl -translate-x-4 -translate-y-4 -z-10"></div>
                 <div className="absolute bottom-0 right-0 w-24 h-24 bg-secondary/20 rounded-2xl translate-x-4 translate-y-4 -z-10"></div>
                 <Image
-                    src="https://placehold.co/600x400.png"
+                    src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753361629/Gemini_Generated_Image_pxrym4pxrym4pxry_jjhrrk.png"
                     alt="Team working"
                     width={600}
                     height={400}

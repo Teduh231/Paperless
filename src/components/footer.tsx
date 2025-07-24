@@ -10,7 +10,7 @@ export function Footer() {
           <div className="space-y-4 md:col-span-2">
             <Link href="/" className="flex items-center gap-2" prefetch={false}>
               <Image 
-                src="https://placehold.co/50x50.png"
+                src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352428/paperless-logo_1_o7mppb.jpg"
                 alt="Paperless Hospital Logo"
                 width={40}
                 height={40}
