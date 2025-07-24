@@ -34,7 +34,7 @@ export function Header() {
   return (
     <header className={cn(
       "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-      hasScrolled ? "bg-background/80 backdrop-blur-lg border-b" : "bg-transparent border-b border-transparent"
+      hasScrolled ? "bg-background/80 backdrop-blur-lg border-b" : "bg-background border-b"
     )}>
         <div className="container mx-auto flex h-16 items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
@@ -46,14 +46,14 @@ export function Header() {
                 data-ai-hint="logo hospital"
                 className="bg-white rounded-md"
               />
-            <span className="text-xl font-bold text-white">Paperless Hospital</span>
+            <span className="text-xl font-bold text-foreground">Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-white/80 transition-colors hover:text-white"
+                className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
                 prefetch={false}
               >
                 {link.label}
@@ -67,7 +67,7 @@ export function Header() {
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-white" />
+                  <Menu className="h-6 w-6 text-foreground" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
               </SheetTrigger>
