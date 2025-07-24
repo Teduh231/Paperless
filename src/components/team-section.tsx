@@ -12,11 +12,11 @@ const teamMembers = [
     bio: "A former chief medical officer with 20 years of experience, Evelyn provides the clinical vision for our products."
   },
   {
-    name: "Marcus Chen",
-    role: "Co-Founder & CTO",
+    name: "Tri Wahyudi",
+    role: "Founder & CEO",
     image: "https://placehold.co/200x200.png",
     "data-ai-hint": "professional man",
-    bio: "Marcus is an AI specialist who architected our core platform, ensuring its scalability and security."
+    bio: "Visionary leader with a passion for transforming Indonesian healthcare through innovative digital solutions."
   },
   {
     name: "Isabella Rossi",
