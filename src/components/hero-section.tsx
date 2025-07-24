@@ -5,7 +5,7 @@ import { GlassCard } from '@/components/ui/glass-card';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full pt-32 pb-16 overflow-hidden">
+    <section className="relative w-full pt-32 pb-32 overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="jumbo absolute -inset-[10px]"></div>
         <div className="wave-bg">
@@ -21,7 +21,7 @@ export function HeroSection() {
         <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground">
           Our AI platform achieves this through features like AI medical scribes, automated document verification, and precise insurance budget control using grouper rates, optimizing the entire process for the benefit of both patients and healthcare providers.
         </p>
-        <div className="mt-8 flex justify-center gap-4 mb-24">
+        <div className="mt-8 flex justify-center gap-4">
           <Button size="lg">Get Your Demo</Button>
         </div>
       </div>

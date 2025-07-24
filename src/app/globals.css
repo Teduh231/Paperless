@@ -70,12 +70,11 @@
 
 .wave-bg {
   position: absolute;
-  margin-top: 100px;
+  top: 0;
   left: 0;
   width: 100%;
   height: 100%;
   overflow: hidden;
-  z-index: 100;
 }
 
 .wave {
@@ -83,24 +82,24 @@
   border-radius: 1000% 1000% 0 0;
   position: absolute;
   width: 200%;
-  height: 12em;
+  height: 100%;
   animation: wave 10s -3s linear infinite;
   transform: translate3d(0, 0, 0);
   opacity: 0.8;
-  bottom: 22em;
+  bottom: -90%;
   left: 0;
   z-index: -1;
 }
 
 .wave:nth-of-type(2) {
-  bottom: 20.75em;
+  bottom: -85%;
   animation: wave 18s linear reverse infinite;
   opacity: 0.8;
   background: hsla(172, 56%, 45%, 0.7); /* #2D9C8D with opacity */
 }
 
 .wave:nth-of-type(3) {
-  bottom: 19.5em;
+  bottom: -80%;
   animation: wave 20s -1s reverse infinite;
   opacity: 0.9;
   background: hsla(184, 76%, 60%, 0.7); /* Midpoint of gradient */
