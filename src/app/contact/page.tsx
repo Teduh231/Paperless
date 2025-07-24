@@ -7,25 +7,25 @@ const offices = [
     {
         title: 'Head Office',
         address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-        image: 'https://images.unsplash.com/photo-1517574439248-a0c86b203a31?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://res.cloudinary.com/demo/image/upload/v1720412328/modern-office.jpg',
         imageHint: 'modern office building'
     },
     {
         title: 'North America - Branch Office',
         address: '166 Geary Str STE 1500 #1368, San Francisco, CA 94108, United States',
-        image: 'https://images.unsplash.com/photo-1753266504370-30154d7b8c77?q=80&w=1508&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://res.cloudinary.com/demo/image/upload/v1720412328/sf-office.jpg',
         imageHint: 'Gits - North America Branch Office'
     },
     {
         title: 'Jakarta - Branch Office',
         address: '13 H. R. Rasuna Said Street, RT.7/RW.2, Kuningan, Setiabudi District, South Jakarta City 12950',
-        image: 'https://images.unsplash.com/photo-1753266506088-6a7f6880e20f?q=80&w=1247&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://res.cloudinary.com/demo/image/upload/v1720412328/jakarta-office.jpg',
         imagehint: 'Gits - Jakarta Branch Office'
     },
     {
         title: 'Bali - Branch Office',
         address: '88 Sunset Road, Seminyak, Kuta District, Badung Regency, Bali 80361',
-        image: 'https://images.unsplash.com/photo-1753266839728-66e6f8312c32?q=80&w=1486&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        image: 'https://res.cloudinary.com/demo/image/upload/v1720412328/bali-office.jpg',
         imagehint: 'Gits - Bali Branch Office'
     },
 ];

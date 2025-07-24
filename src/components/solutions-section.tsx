@@ -3,14 +3,14 @@ import Image from "next/image";
 
 const solutions = [
   {
-    image: "https://images.unsplash.com/photo-1666597107756-ef489e9f1f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnRpZmljaWFsfGVufDB8fHx8MTc1MzIzOTgzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+    image: "https://res.cloudinary.com/demo/image/upload/v1720412328/dashboard-compliance.jpg",
     alt: "AI Insurance Claim Document Compliance Check",
     "data-ai-hint": "dashboard compliance",
     title: "AI Insurance Claim Document Compliance Check",
     description: "An intelligent system that analyzes insurance claim documents based on grouper tariff ICD-10 and ICD-9 codes in digital files, helping to minimize potential claim rejections and accelerate the approval process. our AI compliance by more than 300 regulations from insurance agency in Indonesia."
   },
   {
-    image: "https://images.unsplash.com/photo-1586324304780-c9a5031a3599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYXRpZW50fGVufDB8fHx8MTc1MzIzOTkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+    image: "https://res.cloudinary.com/demo/image/upload/v1720412328/patient-care.jpg",
     alt: "AI for Insurance Patient Cost Control Based on Grouper Tariffs",
     "data-ai-hint": "patient care",
     title: "AI for Insurance Patient Cost Control Based on Grouper Tariffs",

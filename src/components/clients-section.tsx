@@ -12,7 +12,7 @@ export function ClientsSection() {
     <section id="klien" className="relative w-full py-16 text-white">
         <div className="absolute inset-0">
             <Image
-            src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc1MzA1MzkxOXww&ixlib=rb-4.1.0&q=80&w=1080"
+            src="https://res.cloudinary.com/demo/image/upload/v1720412328/hospital-building.jpg"
             alt="Hospital building background"
             layout="fill"
             objectFit="cover"
