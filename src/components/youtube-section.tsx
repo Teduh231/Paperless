@@ -15,7 +15,7 @@ export function YoutubeSection() {
         <section className="w-full py-16 bg-muted">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                    <div className="aspect-w-16 aspect-h-9">
+                    <GlassCard className="p-2 aspect-w-16 aspect-h-9">
                         <iframe 
                             className="w-full h-full rounded-lg"
                             src="https://www.youtube.com/embed/sKmNkXbFv98?si=PpOfJN0-kSPIbfMO" 
@@ -25,8 +25,8 @@ export function YoutubeSection() {
                             referrerPolicy="strict-origin-when-cross-origin" 
                             allowFullScreen>
                         </iframe>
-                    </div>
-                    <div className="aspect-w-16 aspect-h-9">
+                    </GlassCard>
+                    <GlassCard className="p-2 aspect-w-16 aspect-h-9">
                         <iframe 
                             className="w-full h-full rounded-lg"
                             src="https://www.youtube.com/embed/XbXZ413O_9E?si=wKhbl4SN6JtLbqpq" 
@@ -36,7 +36,7 @@ export function YoutubeSection() {
                             referrerPolicy="strict-origin-when-cross-origin" 
                             allowFullScreen>
                         </iframe>
-                    </div>
+                    </GlassCard>
                 </div>
             </div>
         </section>
