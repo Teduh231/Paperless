@@ -75,7 +75,7 @@ export function ChallengesSection() {
                         AI untuk membantu mengubah obrolan dokter dan pasien otomatis langsung mengisi data CPPT, resep, dan resum di SIMRS. Dokter lebih hemat waktu 5-8 menit per pasien dengan memanfaatkan AI yang tim programer kami tempel di SIMRS klien.
                     </p>
                     <div className="mt-8">
-                        <Button size="lg">Jadwalkan Meeting</Button>
+                        <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
                     </div>
                 </div>
             </div>

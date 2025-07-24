@@ -50,7 +50,7 @@ export function FeaturesSection() {
               ))}
             </div>
             <div className="mt-8">
-                <Button>Schedule a Meeting</Button>
+                <Button className="glass-button">Schedule a Meeting</Button>
             </div>
           </div>
           <GlassCard className="p-4">

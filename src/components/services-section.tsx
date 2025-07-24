@@ -12,7 +12,7 @@ export function ServicesSection() {
                             Kami mengkhususkan diri dalam menyediakan tenaga ahli programmer yang berpengalaman serta implementasi kecerdasan artifisial (AI) di rumah sakit.
                         </p>
                         <div className="mt-8">
-                            <Button size="lg">Jadwalkan Meeting</Button>
+                            <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
                         </div>
                     </div>
                     <GlassCard className="p-2 aspect-w-16 aspect-h-9">
