@@ -17,7 +17,6 @@ export function HeroSection() {
         </p>
         <div className="mt-8 flex justify-center gap-4">
           <Button size="lg" className="glass-button">Get Your Demo</Button>
-          <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-black">Learn More</Button>
         </div>
       </div>
     </section>
