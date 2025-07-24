@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 0 0% 98%; /* #F9F9F9 */
-    --foreground: 224 28% 14%; /* #1A202C */
-    --card: 0 0% 100%;
-    --card-foreground: 224 28% 14%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 224 28% 14%;
-    --primary: 217 84% 55%; /* #2F80ED */
-    --primary-foreground: 210 40% 98%;
-    --secondary: 172 56% 36%; /* #2D9C8D */
-    --secondary-foreground: 0 0% 98%;
-    --muted: 220 13% 91%;
-    --muted-foreground: 220 9% 45%;
-    --accent: 220 13% 91%;
-    --accent-foreground: 224 28% 14%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 220 13% 89%;
-    --input: 220 13% 89%;
-    --ring: 217 84% 55%;
+    --background: 210 20% 98%;
+    --foreground: 224 71% 4%;
+    --card: 210 20% 98%;
+    --card-foreground: 224 71% 4%;
+    --popover: 210 20% 98%;
+    --popover-foreground: 224 71% 4%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 172 61% 45%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 14% 45%;
+    --accent: 210 20% 94%;
+    --accent-foreground: 224 71% 4%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 210 20% 89%;
+    --input: 210 20% 89%;
+    --ring: 217 91% 60%;
     --radius: 1rem;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
@@ -70,7 +70,7 @@
 
 .wave-bg {
   position: absolute;
-  margin-top: 250px;
+  margin-top: 100px;
   left: 0;
   width: 100%;
   height: 100%;
