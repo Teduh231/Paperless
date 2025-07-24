@@ -36,7 +36,7 @@ export function Header() {
       "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
       {
         'bg-transparent': !hasScrolled,
-        'bg-navy/90 backdrop-blur-lg border-b border-white/20': hasScrolled,
+        'bg-navy/90 backdrop-blur-lg': hasScrolled,
       }
     )}>
         <div className="container mx-auto flex h-16 items-center justify-between px-6">
@@ -49,7 +49,9 @@ export function Header() {
                 data-ai-hint="logo hospital"
                 className="bg-white rounded-md"
               />
-            <span className={cn("text-xl font-bold text-white")}>Paperless Hospital</span>
+            <span className={cn(
+                "text-xl font-bold text-white"
+            )}>Paperless Hospital</span>
           </Link>
           <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
@@ -66,7 +68,7 @@ export function Header() {
             ))}
           </nav>
           <div className="hidden lg:flex items-center">
-            <Button className={cn("text-white", !hasScrolled && "glass-button")}>Get Your Demo</Button>
+            <Button className="glass-button">Get Your Demo</Button>
           </div>
           <div className="lg:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
