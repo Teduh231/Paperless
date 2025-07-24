@@ -2,6 +2,7 @@ import { ClientsSection } from '@/components/clients-section';
 import { CtaSection } from '@/components/cta-section';
 import { FeaturesSection } from '@/components/features-section';
 import { HeroSection } from '@/components/hero-section';
+import { PortfolioSection } from '@/components/portfolio-section';
 import { SolutionsSection } from '@/components/solutions-section';
 import { YoutubeSection } from '@/components/youtube-section';
 
@@ -19,6 +20,7 @@ export default function Home() {
       <div className="w-full">
         <YoutubeSection />
       </div>
+      <PortfolioSection />
       <div className="w-full">
         <CtaSection />
       </div>

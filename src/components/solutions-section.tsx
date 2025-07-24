@@ -10,7 +10,7 @@ const solutions = [
     description: "An intelligent system that analyzes insurance claim documents based on grouper tariff ICD-10 and ICD-9 codes in digital files, helping to minimize potential claim rejections and accelerate the approval process. our AI compliance by more than 300 regulations from insurance agency in Indonesia."
   },
   {
-    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360678/Gemini_Generated_Image_4bpm3h4bpm3h4bpm_lnqfpo.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360459/Gemini_Generated_Image_ktkwzsktkwzsktkw_od1esr.png",
     alt: "AI for Insurance Patient Cost Control Based on Grouper Tariffs",
     "data-ai-hint": "patient care",
     title: "AI for Insurance Patient Cost Control Based on Grouper Tariffs",
