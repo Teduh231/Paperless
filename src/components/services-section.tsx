@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
-import Image from "next/image";
 
 export function ServicesSection() {
     return (
@@ -16,18 +15,16 @@ export function ServicesSection() {
                             <Button size="lg">Jadwalkan Meeting</Button>
                         </div>
                     </div>
-                    <GlassCard className="p-4 relative group cursor-pointer overflow-hidden rounded-2xl">
-                        <Image 
-                            src="https://placehold.co/600x400.png"
-                            alt="Visi dan perkenalan founder"
-                            width={600}
-                            height={400}
-                            className="rounded-lg w-full h-auto"
-                            data-ai-hint="youtube thumbnail"
-                        />
-                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/80"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-                        </div>
+                    <GlassCard className="p-2 aspect-w-16 aspect-h-9">
+                        <iframe 
+                            className="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/embed/vV3P9yZ4mks?si=fhvhcxEZ6oC7LSIE" 
+                            title="YouTube video player" 
+                            frameBorder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerPolicy="strict-origin-when-cross-origin" 
+                            allowFullScreen>
+                        </iframe>
                     </GlassCard>
                 </div>
             </div>

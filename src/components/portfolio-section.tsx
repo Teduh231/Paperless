@@ -14,20 +14,20 @@ const portfolioItems = [
   {
     image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-1-300x293_akrwtw.png",
     alt: "SLaunchpad AI",
-    title: "1st Winner"
+    title: "2nd Winner"
   },
   {
     image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/logo-300x139_qr121m.png",
     alt: "Healththon",
-    title: "Finalist"
+    title: "1st Winner"
   },
   {
-    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360269/por-3-300x279_ysphp7.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-4-300x175_ysi87g.png",
     alt: "AI Academy for Startups APAC",
     title: "One of the two Indonesian startups that are part of the Google AI Academy APAC"
   },
   {
-    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-4-300x175_ysi87g.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360269/por-3-300x279_ysphp7.png",
     alt: "Another Achievement",
     title: "Another Achievement"
   }
@@ -50,16 +50,16 @@ export function PortfolioSection() {
             {portfolioItems.map((item, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                    <GlassCard className="p-6 flex flex-col items-center justify-center h-full text-center">
-                        <Image
-                            src={item.image}
-                            alt={item.alt}
-                            width={200}
-                            height={150}
-                            className="mb-4 rounded-lg object-contain h-24 w-auto"
-                        />
-                        <p className="text-lg text-muted-foreground font-semibold">{item.title}</p>
-                    </GlassCard>
+                  <GlassCard className="p-6 flex flex-col items-center justify-center h-full text-center">
+                    <Image
+                      src={item.image}
+                      alt={item.alt}
+                      width={200}
+                      height={150}
+                      className="mb-4 rounded-lg object-contain h-24 w-auto"
+                    />
+                    <p className="text-lg text-muted-foreground font-semibold">{item.title}</p>
+                  </GlassCard>
                 </div>
               </CarouselItem>
             ))}
