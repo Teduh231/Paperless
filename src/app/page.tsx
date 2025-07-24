@@ -9,14 +9,14 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center overflow-x-hidden">
       <HeroSection />
-      <div className="w-full container">
+      <div className="w-full">
         <ClientsSection />
       </div>
       <div className="container">
         <FeaturesSection />
         <SolutionsSection />
       </div>
-      <div className="w-full container">
+      <div className="w-full">
         <YoutubeSection />
       </div>
       <div className="w-full">
