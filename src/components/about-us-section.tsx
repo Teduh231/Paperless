@@ -21,7 +21,7 @@ export function AboutUsSection() {
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold">About Us: PaperlessHospital.ID</h1>
-          <p className="mt-6 text-lg text-gray-200">
+          <p className="mt-6 text-lg font-bold text-gray-200">
             At PaperlessHospital.ID, we believe technology is the key to revolutionizing healthcare. We are a team of passionate innovators, dedicated to improving efficiency, accuracy, and the quality of patient care in hospitals and clinics across Indonesia.
           </p>
           <div className="grid md:grid-cols-2 gap-8 mt-10 text-left">

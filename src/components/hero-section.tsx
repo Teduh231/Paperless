@@ -12,7 +12,7 @@ export function HeroSection() {
         <h1 className="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter">
           Faster Claims for Better Patient Care
         </h1>
-        <p className="mt-6 max-w-3xl mx-auto text-lg text-gray-200">
+        <p className="mt-6 max-w-3xl mx-auto text-lg text-gray-200 font-bold">
           Our AI platform achieves this through features like AI medical scribes, automated document verification, and precise insurance budget control using grouper rates, optimizing the entire process for the benefit of both patients and healthcare providers.
         </p>
         <div className="mt-8 flex justify-center gap-4">

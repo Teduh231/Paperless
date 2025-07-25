@@ -42,7 +42,7 @@ export function SolutionsSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
         <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-white">Our Solutions</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-gray-200">
+            <p className="mt-4 max-w-2xl mx-auto text-xl font-bold text-gray-200">
               We provide AI-powered tools designed to optimize hospital management and financial performance.
             </p>
         </div>

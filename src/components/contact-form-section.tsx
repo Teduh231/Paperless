@@ -197,7 +197,7 @@ export function ContactFormSection() {
             />
             
             <div>
-                <Button type="submit" size="lg" className="w-full glass-button bg-secondary hover:bg-secondary/80 text-white">Send Message</Button>
+                <Button type="submit" size="lg" className="w-full glass-button bg-secondary hover:bg-[#1F3957] text-white">Send Message</Button>
             </div>
         </form>
         </Form>
