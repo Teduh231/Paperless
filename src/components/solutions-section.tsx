@@ -27,17 +27,28 @@ const solutions = [
 
 export function SolutionsSection() {
   return (
-    <section id="solusi" className="w-full py-16 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="solusi" className="w-full py-16 relative text-white">
+      <div className="absolute inset-0">
+        <Image
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753410973/Gemini_Generated_Image_dug3bcdug3bcdug3_kpsu7p.png"
+          alt="Solutions Background"
+          layout="fill"
+          objectFit="cover"
+          className="z-0"
+          data-ai-hint="abstract technology"
+        />
+        <div className="absolute inset-0 bg-black/60 z-10"></div>
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
         <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Solutions</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+            <h2 className="text-3xl md:text-4xl font-bold text-white">Our Solutions</h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-gray-200">
               We provide AI-powered tools designed to optimize hospital management and financial performance.
             </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {solutions.map((solution, index) => (
-             <GlassCard key={index} className="p-6 flex flex-col items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-4">
+             <GlassCard key={index} className="p-6 flex flex-col items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-4 bg-black/30 border-white/20 text-white backdrop-blur-sm">
                 <Image 
                   src={solution.image}
                   alt={solution.alt}
@@ -47,8 +58,8 @@ export function SolutionsSection() {
                   data-ai-hint={solution['data-ai-hint']}
                 />
                 <div className="flex flex-col flex-grow">
-                  <h3 className="text-xl font-bold text-foreground mb-2">{solution.title}</h3>
-                  <p className="text-muted-foreground flex-grow">{solution.description}</p>
+                  <h3 className="text-xl font-bold text-white mb-2">{solution.title}</h3>
+                  <p className="text-white/90 flex-grow">{solution.description}</p>
                 </div>
              </GlassCard>
           ))}

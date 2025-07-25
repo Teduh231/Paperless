@@ -16,6 +16,8 @@ export default function Home() {
       </div>
       <div className="container">
         <FeaturesSection />
+      </div>
+      <div className="w-full">
         <SolutionsSection />
       </div>
       <div className="w-full">
