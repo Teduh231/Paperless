@@ -58,24 +58,24 @@ export function ContactFormSection() {
   }
 
   return (
-    <GlassCard className="p-8">
+    <GlassCard className="p-8 bg-black/30 backdrop-blur-sm border-white/20">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
             <div className="flex items-center gap-3">
                 <Mail className="w-6 h-6 text-secondary" />
                 <div>
-                    <p className="font-semibold">Email</p>
-                    <p className="text-muted-foreground">contact@paperlesshospital.id</p>
+                    <p className="font-semibold text-white">Email</p>
+                    <p className="text-white/80">contact@paperlesshospital.id</p>
                 </div>
             </div>
             <div className="flex items-center gap-3">
                 <Phone className="w-6 h-6 text-secondary" />
                 <div>
-                    <p className="font-semibold">Whatsapp</p>
-                    <p className="text-muted-foreground">+6285296113088 (chat only)</p>
+                    <p className="font-semibold text-white">Whatsapp</p>
+                    <p className="text-white/80">+6285296113088 (chat only)</p>
                 </div>
             </div>
         </div>
-        <p className="text-muted-foreground mb-8">
+        <p className="text-white/80 mb-8">
             Tell us what you need by filling out the form below, and our expert solutions team will get back to you within 1-24 working hours. We're excited to help turn your vision into reality!
         </p>
         <Form {...form}>
@@ -86,9 +86,9 @@ export function ContactFormSection() {
                     name="fullName"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Full Name</FormLabel>
+                        <FormLabel className="text-white/90">Full Name</FormLabel>
                         <FormControl>
-                        <Input placeholder="Enter name" {...field} />
+                        <Input placeholder="Enter name" {...field} className="bg-transparent text-white placeholder:text-white/60" />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
@@ -99,9 +99,9 @@ export function ContactFormSection() {
                     name="email"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Email</FormLabel>
+                        <FormLabel className="text-white/90">Email</FormLabel>
                         <FormControl>
-                        <Input placeholder="Enter work email" {...field} />
+                        <Input placeholder="Enter work email" {...field} className="bg-transparent text-white placeholder:text-white/60" />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
@@ -114,9 +114,9 @@ export function ContactFormSection() {
                     name="phone"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Phone Number</FormLabel>
+                        <FormLabel className="text-white/90">Phone Number</FormLabel>
                         <FormControl>
-                        <Input placeholder="Enter phone number" {...field} />
+                        <Input placeholder="Enter phone number" {...field} className="bg-transparent text-white placeholder:text-white/60" />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
@@ -127,9 +127,9 @@ export function ContactFormSection() {
                     name="company"
                     render={({ field }) => (
                     <FormItem>
-                        <FormLabel>Company</FormLabel>
+                        <FormLabel className="text-white/90">Company</FormLabel>
                         <FormControl>
-                        <Input placeholder="Enter company" {...field} />
+                        <Input placeholder="Enter company" {...field} className="bg-transparent text-white placeholder:text-white/60" />
                         </FormControl>
                         <FormMessage />
                     </FormItem>
@@ -141,10 +141,10 @@ export function ContactFormSection() {
                 name="inquiry"
                 render={({ field }) => (
                 <FormItem>
-                    <FormLabel>Inquiry</FormLabel>
+                    <FormLabel className="text-white/90">Inquiry</FormLabel>
                     <Select onValueChange={field.onChange} defaultValue={field.value}>
                     <FormControl>
-                        <SelectTrigger>
+                        <SelectTrigger className="bg-transparent text-white">
                         <SelectValue placeholder="Select inquiry" />
                         </SelectTrigger>
                     </FormControl>
@@ -164,10 +164,10 @@ export function ContactFormSection() {
                 name="budget"
                 render={({ field }) => (
                 <FormItem>
-                    <FormLabel>Budget</FormLabel>
+                    <FormLabel className="text-white/90">Budget</FormLabel>
                     <Select onValueChange={field.onChange} defaultValue={field.value}>
                     <FormControl>
-                        <SelectTrigger>
+                        <SelectTrigger className="bg-transparent text-white">
                         <SelectValue placeholder="Select budget" />
                         </SelectTrigger>
                     </FormControl>
@@ -187,9 +187,9 @@ export function ContactFormSection() {
                 name="message"
                 render={({ field }) => (
                 <FormItem>
-                    <FormLabel>Message</FormLabel>
+                    <FormLabel className="text-white/90">Message</FormLabel>
                     <FormControl>
-                    <Textarea placeholder="Enter Message" {...field} rows={4} />
+                    <Textarea placeholder="Enter Message" {...field} rows={4} className="bg-transparent text-white placeholder:text-white/60" />
                     </FormControl>
                     <FormMessage />
                 </FormItem>
