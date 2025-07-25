@@ -35,8 +35,8 @@ export function BenefitsSection() {
                 <Image
                     src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753361629/Gemini_Generated_Image_pxrym4pxrym4pxry_jjhrrk.png"
                     alt="Team working"
-                    width={600}
-                    height={400}
+                    width={500}
+                    height={350}
                     className="rounded-2xl relative z-10"
                     data-ai-hint="team collaboration"
                 />
