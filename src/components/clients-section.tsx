@@ -26,9 +26,9 @@ export function ClientsSection() {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-white">Our Clients</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center px-16">
           {clients.map((client, index) => (
-            <div key={index} className="p-6 transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 flex flex-col items-center justify-center gap-4">
+            <div key={index} className="p-2 transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 flex flex-col items-center justify-center gap-4">
               <Hospital className="w-12 h-12 text-white/90" />
               <div>
                 <p className="text-4xl font-bold text-white">{client.count}</p>
