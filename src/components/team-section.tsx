@@ -1,4 +1,5 @@
-import { Card } from '@/components/ui/card';
+
+import { GlassCard } from '@/components/ui/glass-card';
 import Image from 'next/image';
 import { Linkedin } from 'lucide-react';
 import Link from 'next/link';
@@ -15,33 +16,25 @@ const teamMembers = [
 
 export function TeamSection() {
   return (
-    <section className="w-full py-16 bg-background relative overflow-hidden">
+    <section className="w-full py-16 text-white relative">
         <div className="absolute inset-0 z-0">
-            <svg
-            className="absolute inset-0 h-full w-full"
-            xmlns="http://www.w3.org/2000/svg"
-            >
-            <defs>
-                <pattern
-                id="pattern"
-                width="40"
-                height="40"
-                patternUnits="userSpaceOnUse"
-                >
-                <circle cx="20" cy="20" r="1" className="fill-muted" />
-                </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#pattern)" />
-            </svg>
+            <Image
+                src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753425747/Gemini_Generated_Image_hx1ukfhx1ukfhx1u_uk2qwh.png"
+                alt="Team background"
+                layout="fill"
+                objectFit="cover"
+                data-ai-hint="team collaboration"
+            />
+            <div className="absolute inset-0 bg-black/60"></div>
         </div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Meet the Team</h2>
-          <p className="mt-4 text-lg text-muted-foreground">The leaders driving the paperless revolution.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-white">Meet the Team</h2>
+          <p className="mt-4 text-lg text-gray-200">The leaders driving the paperless revolution.</p>
         </div>
         <div className="flex justify-center">
           {teamMembers.map((member, index) => (
-            <Card key={index} className="p-6 text-center transition-transform duration-300 hover:scale-105 max-w-sm">
+            <GlassCard key={index} className="p-6 text-center transition-transform duration-300 hover:scale-105 max-w-sm bg-black/30 backdrop-blur-sm border-white/20">
               <Image 
                 src={member.image}
                 alt={member.name}
@@ -50,13 +43,13 @@ export function TeamSection() {
                 className="rounded-full mx-auto mb-4"
                 data-ai-hint={member['data-ai-hint']}
               />
-              <h3 className="text-xl font-bold text-foreground">{member.name}</h3>
+              <h3 className="text-xl font-bold text-white">{member.name}</h3>
               <p className="text-secondary font-semibold mb-2">{member.role}</p>
-              <p className="text-muted-foreground text-sm mb-4">{member.bio}</p>
-              <Link href="#" className="text-muted-foreground transition hover:text-primary">
+              <p className="text-white/80 text-sm mb-4">{member.bio}</p>
+              <Link href="#" className="text-white/80 transition hover:text-white">
                 <Linkedin size={20} className="mx-auto" />
               </Link>
-            </Card>
+            </GlassCard>
           ))}
         </div>
       </div>
