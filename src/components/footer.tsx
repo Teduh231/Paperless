@@ -37,7 +37,7 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="font-semibold mb-4">Ikuti Kami</h3>
+            <h3 className="font-semibold mb-4">Follow Us</h3>
             <div className="flex space-x-4">
               <Link href="#" className="text-white/80 transition hover:text-white"><Youtube size={20} /></Link>
               <Link href="#" className="text-white/80 transition hover:text-white"><Instagram size={20} /></Link>

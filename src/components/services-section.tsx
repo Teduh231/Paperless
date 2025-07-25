@@ -17,12 +17,12 @@ export function ServicesSection() {
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
                 <div className="grid md:grid-cols-2 gap-16 items-center">
                     <div>
-                        <h1 className="text-4xl md:text-5xl font-bold">Penyuplai Tenaga Ahli Programmer Kesehatan</h1>
+                        <h1 className="text-4xl md:text-5xl font-bold">Supplier of Health Programmer Experts</h1>
                         <p className="mt-4 text-lg text-gray-200">
-                            Kami mengkhususkan diri dalam menyediakan tenaga ahli programmer yang berpengalaman serta implementasi kecerdasan artifisial (AI) di rumah sakit.
+                            We specialize in providing experienced programmer experts and implementing artificial intelligence (AI) in hospitals.
                         </p>
                         <div className="mt-8">
-                            <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
+                            <Button size="lg" className="glass-button">Schedule a Meeting</Button>
                         </div>
                     </div>
                     <GlassCard className="p-2 h-96">

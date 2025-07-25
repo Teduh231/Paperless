@@ -14,7 +14,7 @@ const challenges = [
                 <path d="M12 14v.01" />
             </svg>
         ),
-        text: "Punya SIMRS Tapi Tidak Terimplementasi dengan Baik",
+        text: "Have a HIS but it's not well-implemented",
     },
     {
         icon: (
@@ -23,7 +23,7 @@ const challenges = [
                 <rect x="9" y="12" width="6" height="4" rx="1" />
             </svg>
         ),
-        text: "SIMRS Tidak Memenuhi Kebutuhan Medis dan Manajemen",
+        text: "HIS does not meet medical and management needs",
     },
     {
         icon: (
@@ -39,7 +39,7 @@ const challenges = [
                 <path d="M12 20v2" />
             </svg>
         ),
-        text: "Risiko Besar Saat Ingin Mengganti SIMRS",
+        text: "Big risks when wanting to replace the HIS",
     },
     {
         icon: (
@@ -53,7 +53,7 @@ const challenges = [
                 <path d="M8 10h8" />
             </svg>
         ),
-        text: "Tampilan SIMRS Kurang Menarik dan User Journey Terlalu Rumit",
+        text: "HIS display is less attractive and the user journey is too complicated",
     },
 ]
 
@@ -70,12 +70,12 @@ export function ChallengesSection() {
                     ))}
                 </div>
                 <div className="text-center">
-                    <h2 className="text-3xl md:text-4xl font-bold text-foreground">KAMI BERHASIL! MEWUJUDKAN...</h2>
+                    <h2 className="text-3xl md:text-4xl font-bold text-foreground">WE SUCCEEDED! REALIZING...</h2>
                     <p className="mt-4 max-w-4xl mx-auto text-lg text-muted-foreground">
-                        AI untuk membantu mengubah obrolan dokter dan pasien otomatis langsung mengisi data CPPT, resep, dan resum di SIMRS. Dokter lebih hemat waktu 5-8 menit per pasien dengan memanfaatkan AI yang tim programer kami tempel di SIMRS klien.
+                        AI to help convert doctor-patient conversations automatically fills in CPPT, prescription, and summary data in the HIS. Doctors save 5-8 minutes per patient by utilizing the AI that our programmer team embeds in the client's HIS.
                     </p>
                     <div className="mt-8">
-                        <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
+                        <Button size="lg" className="glass-button">Schedule a Meeting</Button>
                     </div>
                 </div>
             </div>

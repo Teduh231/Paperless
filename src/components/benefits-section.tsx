@@ -5,19 +5,19 @@ import Image from "next/image";
 const benefits = [
   {
     title: "Advanced Technology",
-    description: "Kami menggunakan teknologi terbaru untuk memastikan sistem yang aman, efisien, dan ramah pengguna."
+    description: "We use the latest technology to ensure a secure, efficient, and user-friendly system."
   },
   {
     title: "Experienced Team",
-    description: "Tim ahli kami memiliki pengalaman luas dalam pengembangan dan implementasi sistem informasi rumah sakit."
+    description: "Our expert team has extensive experience in the development and implementation of hospital information systems."
   },
   {
     title: "Customization",
-    description: "Layanan kami dapat disesuaikan dengan kebutuhan spesifik rumah sakit dan klinik Anda."
+    description: "Our services can be tailored to the specific needs of your hospital and clinic."
   },
   {
     title: "Support & Training",
-    description: "Kami menyediakan dukungan teknis dan pelatihan berkelanjutan untuk memastikan keberhasilan implementasi."
+    description: "We provide ongoing technical support and training to ensure successful implementation."
   },
 ]
 
@@ -26,7 +26,7 @@ export function BenefitsSection() {
     <section id="benefits" className="w-full py-16 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Kenapa Harus PaperlessHospital.ID</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Why Choose PaperlessHospital.ID</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="relative">
@@ -51,7 +51,7 @@ export function BenefitsSection() {
             </div>
         </div>
         <div className="text-center mt-12">
-            <Button size="lg" className="glass-button">Jadwalkan Meeting</Button>
+            <Button size="lg" className="glass-button">Schedule a Meeting</Button>
         </div>
       </div>
     </section>

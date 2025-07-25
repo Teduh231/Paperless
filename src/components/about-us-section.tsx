@@ -20,21 +20,21 @@ export function AboutUsSection() {
       </div>
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold">Tentang Kami: PaperlessHospital.ID</h1>
+          <h1 className="text-4xl md:text-5xl font-bold">About Us: PaperlessHospital.ID</h1>
           <p className="mt-6 text-lg text-gray-200">
-            Di PaperlessHospital.ID, kami percaya bahwa teknologi adalah kunci untuk merevolusi layanan kesehatan. Kami adalah tim inovator yang bersemangat, berdedikasi untuk meningkatkan efisiensi, akurasi, dan kualitas perawatan pasien di rumah sakit dan klinik di seluruh Indonesia.
+            At PaperlessHospital.ID, we believe technology is the key to revolutionizing healthcare. We are a team of passionate innovators, dedicated to improving efficiency, accuracy, and the quality of patient care in hospitals and clinics across Indonesia.
           </p>
           <div className="grid md:grid-cols-2 gap-8 mt-10 text-left">
             <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm border border-white/20">
-              <h3 className="text-2xl font-bold mb-2">Misi Kami</h3>
+              <h3 className="text-2xl font-bold mb-2">Our Mission</h3>
               <p className="text-gray-300">
-                Misi kami adalah memberdayakan fasilitas kesehatan dengan solusi digital terdepan yang mengoptimalkan alur kerja klinis, meningkatkan presisi dokumentasi medis, dan memastikan kepatuhan klaim asuransi. Kami bertujuan untuk mengurangi beban administratif, memungkinkan para profesional medis untuk fokus sepenuhnya pada yang terpenting: merawat pasien.
+                Our mission is to empower healthcare facilities with leading digital solutions that optimize clinical workflows, enhance the precision of medical documentation, and ensure insurance claim compliance. We aim to reduce the administrative burden, allowing medical professionals to focus fully on what matters most: caring for patients.
               </p>
             </div>
             <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm border border-white/20">
-              <h3 className="text-2xl font-bold mb-2">Visi Kami</h3>
+              <h3 className="text-2xl font-bold mb-2">Our Vision</h3>
               <p className="text-gray-300">
-                Kami membayangkan masa depan di mana setiap rumah sakit dan klinik di Indonesia beroperasi dengan efisiensi maksimal, didukung oleh teknologi cerdas yang intuitif dan terintegrasi. PaperlessHospital.ID hadir untuk mewujudkan visi tersebut, membangun ekosistem kesehatan yang lebih baik dan lebih responsif untuk semua.
+                We envision a future where every hospital and clinic in Indonesia operates at maximum efficiency, supported by smart, intuitive, and integrated technology. PaperlessHospital.ID is here to realize that vision, building a better and more responsive healthcare ecosystem for all.
               </p>
             </div>
           </div>
