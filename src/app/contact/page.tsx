@@ -8,25 +8,25 @@ const offices = [
     {
         title: 'Head Office',
         address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-        image: 'https://placehold.co/400x200.png',
+        image: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753351881/main_office_gits_sm9f7v.png',
         'data-ai-hint': 'office building'
     },
     {
         title: 'North America - Branch Office',
         address: '166 Geary Str STE 1500 #1368, San Francisco, CA 94108, United States',
-        image: 'https://placehold.co/400x200.png',
+        image: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753351945/Gits-american-branch_vndivl.png',
         'data-ai-hint': 'san francisco'
     },
     {
         title: 'Jakarta - Branch Office',
         address: '13 H. R. Rasuna Said Street, RT.7/RW.2, Kuningan, Setiabudi District, South Jakarta City 12950',
-        image: 'https://placehold.co/400x200.png',
+        image: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753351942/Gits-jakarta_branch_h2nozd.jpg',
         'data-ai-hint': 'jakarta skyline'
     },
     {
         title: 'Bali - Branch Office',
         address: '88 Sunset Road, Seminyak, Kuta District, Badung Regency, Bali 80361',
-        image: 'https://placehold.co/400x200.png',
+        image: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753351944/Gits-bali_branch_roach3.jpg',
         'data-ai-hint': 'bali beach'
     },
 ];
