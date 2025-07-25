@@ -66,7 +66,6 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-             <Button className="glass-button">Get Your Demo</Button>
           </nav>
           <div className="lg:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
@@ -106,7 +105,6 @@ export function Header() {
                       </Link>
                     ))}
                   </nav>
-                  <Button className="mt-4 w-full glass-button">Get Your Demo</Button>
                 </div>
               </SheetContent>
             </Sheet>

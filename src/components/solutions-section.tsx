@@ -30,7 +30,7 @@ export function SolutionsSection() {
     <section id="solusi" className="w-full py-16 relative text-white">
       <div className="absolute inset-0">
         <Image
-          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753410973/Gemini_Generated_Image_dug3bcdug3bcdug3_kpsu7p.png"
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753411286/Gemini_Generated_Image_k978duk978duk978_hanbh3.png"
           alt="Solutions Background"
           layout="fill"
           objectFit="cover"
