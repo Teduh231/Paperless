@@ -9,7 +9,7 @@ const clients = [
 
 export function ClientsSection() {
   return (
-    <section id="klien" className="relative w-full text-white h-[820px] flex items-center">
+    <section id="klien" className="relative w-full text-white h-[320px] flex items-center">
         <div className="absolute inset-0">
             <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg"

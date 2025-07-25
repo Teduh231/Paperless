@@ -17,7 +17,7 @@ const solutions = [
     description: "A tool that predicts the hospital’s potential revenue from INACBG/National Grouper Tariff codes based on CPPT data/Integrated Care Records (ICD-10 and ICD-9 codes), and integrates drug and procedure costs to provide real-time analysis per insured patient, identifying profitability and potential losses."
   },
   {
-    image: "https://placehold.co/1280x760.png",
+    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753410613/Gemini_Generated_Image_he66rihe66rihe66_q4fyaq.png",
     alt: "AI-Powered Hospital Management Dashboard",
     "data-ai-hint": "management dashboard",
     title: "AI-Powered Hospital Management Dashboard",

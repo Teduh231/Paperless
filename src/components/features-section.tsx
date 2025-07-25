@@ -60,10 +60,6 @@ export function FeaturesSection() {
                 </GlassCard>
             ))}
         </div>
-
-        <div className="mt-16 text-center">
-            <Button size="lg" className="glass-button">Schedule a Meeting</Button>
-        </div>
       </div>
     </section>
   );
