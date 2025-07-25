@@ -15,6 +15,13 @@ const solutions = [
     "data-ai-hint": "patient care",
     title: "AI for Insurance Patient Cost Control Based on Grouper Tariffs",
     description: "A tool that predicts the hospital’s potential revenue from INACBG/National Grouper Tariff codes based on CPPT data/Integrated Care Records (ICD-10 and ICD-9 codes), and integrates drug and procedure costs to provide real-time analysis per insured patient, identifying profitability and potential losses."
+  },
+  {
+    image: "https://placehold.co/1280x760.png",
+    alt: "AI-Powered Hospital Management Dashboard",
+    "data-ai-hint": "management dashboard",
+    title: "AI-Powered Hospital Management Dashboard",
+    description: "A comprehensive dashboard that provides real-time insights into hospital operations, from patient flow to resource allocation, enabling data-driven decision-making for administrators."
   }
 ];
 
@@ -22,9 +29,9 @@ export function SolutionsSection() {
   return (
     <section id="solusi" className="w-full py-16 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {solutions.map((solution, index) => (
-             <GlassCard key={index} className="p-6 flex flex-col items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-8 md:w-1/2">
+             <GlassCard key={index} className="p-6 flex flex-col items-start text-left transition-all duration-300 hover:border-secondary/50 hover:scale-105 gap-8">
                 <div>
                   <Image 
                     src={solution.image}
