@@ -25,13 +25,13 @@ export function BenefitsSection() {
   return (
     <section id="benefits" className="w-full py-16 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
+        <div className="text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Why Choose PaperlessHospital.ID</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="relative">
                 <div className="absolute top-0 left-0 w-24 h-24 bg-primary/20 rounded-2xl -translate-x-4 -translate-y-4 -z-10"></div>
-                <div className="absolute bottom-0 right-0 w-24 h-24 bg-secondary/20 rounded-2xl translate-x-4 translate-y-4 -z-10"></div>
+                <div className="absolute bottom-0 right-0 w-20 h-20 bg-secondary/20 rounded-2xl translate-x-4 translate-y-4 -z-10"></div>
                 <Image
                     src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753361629/Gemini_Generated_Image_pxrym4pxrym4pxry_jjhrrk.png"
                     alt="Team working"
@@ -50,7 +50,7 @@ export function BenefitsSection() {
                 ))}
             </div>
         </div>
-        <div className="text-center mt-12">
+        <div className="text-center mt-10">
             <Button size="lg" className="glass-button bg-secondary hover:bg-secondary/80">Schedule a Meeting</Button>
         </div>
       </div>

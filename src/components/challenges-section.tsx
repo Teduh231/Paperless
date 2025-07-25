@@ -61,7 +61,7 @@ export function ChallengesSection() {
     return (
         <section className="w-full py-16">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
                     {challenges.map((challenge, index) => (
                         <GlassCard key={index} className="p-6 flex items-center gap-6">
                             <div className="bg-primary/20 p-4 rounded-lg">{challenge.icon}</div>
