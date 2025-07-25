@@ -37,7 +37,7 @@ export default function ContactPage() {
         <section className="relative w-full py-16 pt-32 text-white overflow-hidden">
              <div className="absolute inset-0 z-0">
                 <Image
-                    src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753414499/Gemini_Generated_Image_ef78yeef78yeef78_ppw9ph.png"
+                    src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753416458/Gemini_Generated_Image_8j7nx78j7nx78j7n_wyrnhi.png"
                     alt="Abstract background"
                     layout="fill"
                     objectFit="cover"

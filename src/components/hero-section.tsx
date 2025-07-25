@@ -5,7 +5,7 @@ export function HeroSection() {
   return (
     <section 
       className="relative w-full bg-cover bg-center bg-no-repeat text-white h-[70vh] flex flex-col" 
-      style={{ backgroundImage: "url('https://res.cloudinary.com/dxxtngqrt/image/upload/v1753352109/Ai-generated_Hospital_thprml.jpg')" }}
+      style={{ backgroundImage: "url('https://res.cloudinary.com/dxxtngqrt/image/upload/v1753359720/gemini_generated_image_3zmefo3zmefo3zme_720_y3jg3l.jpg')" }}
     >
       <div className="absolute inset-0 bg-black/60 z-10"></div>
       <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8 text-center flex-grow flex flex-col justify-center">

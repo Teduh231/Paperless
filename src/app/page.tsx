@@ -10,10 +10,10 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center overflow-x-hidden">
       <HeroSection />
-      <PortfolioSection />
       <div className="w-full">
         <ClientsSection />
       </div>
+      <PortfolioSection />
       <div className="container">
         <FeaturesSection />
       </div>
