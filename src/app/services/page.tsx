@@ -5,7 +5,7 @@ import { ServicesSection } from '@/components/services-section';
 
 export default function ServicesPage() {
   return (
-    <div className="space-y-32">
+    <div className="space-y-16">
       <ServicesSection />
       <ChallengesSection />
       <BenefitsSection />
