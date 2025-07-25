@@ -19,16 +19,8 @@ const portfolioItems = [
     alt: "Healththon",
   },
   {
-    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-4-300x175_ysi87g.png",
-    alt: "AI Academy for Startups APAC",
-  },
-  {
     image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360269/por-3-300x279_ysphp7.png",
     alt: "Another Achievement",
-  },
-   {
-    image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/logo-300x139_qr121m.png",
-    alt: "Healththon",
   },
   {
     image: "https://res.cloudinary.com/dxxtngqrt/image/upload/v1753360268/por-4-300x175_ysi87g.png",
@@ -41,7 +33,7 @@ export function PortfolioSection() {
     <section className="w-full py-8 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8">
-            <h3 className="text-lg text-muted-foreground font-semibold">Some of the startups we've helped</h3>
+            <h3 className="text-lg text-muted-foreground font-semibold">Our Achievement</h3>
         </div>
         <Carousel
           opts={{
