@@ -74,9 +74,6 @@ export function ChallengesSection() {
                     <p className="mt-4 max-w-4xl mx-auto text-lg text-muted-foreground">
                         AI to help convert doctor-patient conversations automatically fills in CPPT, prescription, and summary data in the HIS. Doctors save 5-8 minutes per patient by utilizing the AI that our programmer team embeds in the client's HIS.
                     </p>
-                    <div className="mt-8">
-                        <Button size="lg" className="glass-button">Schedule a Meeting</Button>
-                    </div>
                 </div>
             </div>
         </section>
