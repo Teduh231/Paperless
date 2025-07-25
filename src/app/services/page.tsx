@@ -9,7 +9,6 @@ export default function ServicesPage() {
       <ServicesSection />
       <ChallengesSection />
       <BenefitsSection />
-      <PortfolioSection />
     </div>
   );
 }

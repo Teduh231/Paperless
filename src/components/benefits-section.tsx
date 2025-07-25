@@ -51,7 +51,7 @@ export function BenefitsSection() {
             </div>
         </div>
         <div className="text-center mt-12">
-            <Button size="lg" className="glass-button">Schedule a Meeting</Button>
+            <Button size="lg" className="glass-button bg-secondary hover:bg-secondary/80">Schedule a Meeting</Button>
         </div>
       </div>
     </section>
