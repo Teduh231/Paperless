@@ -34,7 +34,7 @@ export function FeaturesSection() {
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">Enhance Hospital Efficiency by Streamlining Clinical Workflows</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Save valuable time for clinicians and reduce administrative workloads with PaperlessHospital, designed for both hospitals and clinics. PaperlessHospital integrates AI Scribe technology to seamlessly capture and summarize patient visits, alongside Medical Dictation for precise voice-to-text documentation, and Medical Search for quick, efficient data retrieval. With easy installation and full compatibility across all EHR systems, PaperlessHospital enhances the efficiency of your medical practice. Start optimizing clinical documentation in your hospital or clinic with PaperlessHospital today.
+              PaperlessHospital saves clinicians time by reducing administrative tasks. Our platform uses AI Scribe, Medical Dictation, and Medical Search to streamline documentation and data retrieval. It's easy to install and compatible with all EHR systems, enhancing efficiency for your hospital or clinic.
             </p>
             <div className="mt-8 space-y-6">
               {benefits.map((benefit, index) => (
