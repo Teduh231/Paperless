@@ -1,6 +1,13 @@
 
 import * as React from "react"
 import Image from "next/image"
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
 
 const portfolioItems = [
   {
@@ -36,19 +43,31 @@ export function PortfolioSection() {
         <div className="text-center mb-8">
             <h3 className="text-lg text-muted-foreground font-semibold">Some of the startups we've helped</h3>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center">
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          className="w-full max-w-sm sm:max-w-md md:max-w-2xl lg:max-w-4xl mx-auto"
+        >
+          <CarouselContent className="-ml-2">
             {portfolioItems.map((item, index) => (
-                <div key={index} className="flex justify-center">
-                    <Image
-                      src={item.image}
-                      alt={item.alt}
-                      width={150}
-                      height={75}
-                      className="object-contain h-16 w-auto opacity-60 hover:opacity-100 transition-opacity"
-                    />
-                </div>
+                <CarouselItem key={index} className="pl-2 basis-1/2 md:basis-1/3 lg:basis-1/5">
+                    <div className="p-1 flex justify-center items-center h-full">
+                        <Image
+                          src={item.image}
+                          alt={item.alt}
+                          width={150}
+                          height={75}
+                          className="object-contain h-16 w-auto opacity-60 hover:opacity-100 transition-opacity"
+                        />
+                    </div>
+                </CarouselItem>
             ))}
-        </div>
+          </CarouselContent>
+          <CarouselPrevious />
+          <CarouselNext />
+        </Carousel>
       </div>
     </section>
   )
