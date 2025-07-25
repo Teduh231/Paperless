@@ -2,6 +2,7 @@
 
 import { ContactFormSection } from '@/components/contact-form-section';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { GlassCard } from '@/components/ui/glass-card';
 import Image from 'next/image';
 
 const offices = [
@@ -33,17 +34,24 @@ const offices = [
 
 export default function ContactPage() {
     return (
-        <section className="relative w-full py-16 pt-32 text-white">
-             <div className="absolute inset-0">
-                <Image
-                    src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753401748/Gemini_Generated_Image_ye2v7xye2v7xye2v_xg1dpz.png"
-                    alt="Contact background"
-                    layout="fill"
-                    objectFit="cover"
-                    className="z-0"
-                    data-ai-hint="contact us"
-                />
-                <div className="absolute inset-0 bg-black/60 z-10"></div>
+        <section className="relative w-full py-16 pt-32 bg-background text-foreground overflow-hidden">
+             <div className="absolute inset-0 z-0">
+                <svg
+                className="absolute inset-0 h-full w-full"
+                xmlns="http://www.w3.org/2000/svg"
+                >
+                <defs>
+                    <pattern
+                    id="pattern-contact"
+                    width="40"
+                    height="40"
+                    patternUnits="userSpaceOnUse"
+                    >
+                    <circle cx="20" cy="20" r="1" className="fill-muted" />
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#pattern-contact)" />
+                </svg>
             </div>
             <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
@@ -55,14 +63,14 @@ export default function ContactPage() {
                     <div className="space-y-8">
                         <div>
                             <span className="text-sm font-bold text-primary tracking-widest">CONTACT US</span>
-                            <h1 className="text-4xl md:text-5xl font-bold text-white mt-2">
+                            <h1 className="text-4xl md:text-5xl font-bold text-foreground mt-2">
                                 Have an Idea or a Project in Mind? <span className="text-secondary">Let's Bring It to Life!</span>
                             </h1>
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             {offices.map((office, index) => {
                                 return (
-                                    <Card key={index} className="overflow-hidden bg-black/30 border-white/20 text-white backdrop-blur-sm">
+                                    <GlassCard key={index} className="overflow-hidden">
                                         <CardHeader className='p-0'>
                                              <Image
                                                 src={office.image}
@@ -74,10 +82,10 @@ export default function ContactPage() {
                                             />
                                         </CardHeader>
                                         <CardContent className="p-4">
-                                            <CardTitle className="text-lg mb-2 text-white">{office.title}</CardTitle>
-                                            <p className="text-sm text-white/90">{office.address}</p>
+                                            <CardTitle className="text-lg mb-2 text-foreground">{office.title}</CardTitle>
+                                            <p className="text-sm text-muted-foreground">{office.address}</p>
                                         </CardContent>
-                                    </Card>
+                                    </GlassCard>
                                 )
                             })}
                         </div>
